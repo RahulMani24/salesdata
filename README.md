@@ -10,7 +10,7 @@ py -m pip install -r requirements.txt
 
 ## 2. config json
 
-Copy `config.example.json` to `config.json`, then enter your MySQL password. Keep `config.json` private; it is ignored by Git.
+Copy `config.example.json` to `config.json`, then enter your password. Keep `config.json` private; it is ignored by Git.
 
 ## 3. Configure Gmail reports
 
