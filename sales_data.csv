@@ -1,0 +1,1001 @@
+Order_ID,Order_Date,Branch,Product,Category,Quantity,Unit_Price,Revenue,Return_Quantity,Payment_Method
+ORD0001,2026-11-21,Chennai,Headphones,Electronics,3,1602.01,4806.03,0,Net Banking
+ORD0002,2026-09-12,Salem,Chair,Furniture,4,1119.19,4476.76,0,Net Banking
+ORD0003,2026-09-04,Salem,Jacket,Clothing,10,1817.23,18172.3,0,Cash
+ORD0004,2026-09-21,Trichy,Sugar,Grocery,6,46.22,277.32,4,Cash
+ORD0005,2026-10-16,Madurai,Rice,Grocery,9,83.78,754.02,7,Cash
+ORD0006,2026-11-10,Madurai,Oil,Grocery,1,205.69,205.69,0,Credit Card
+ORD0007,2026-09-11,Coimbatore,Keyboard,Electronics,6,1194.93,7169.58,0,Credit Card
+ORD0008,2026-09-27,Madurai,Mouse,Electronics,9,1025.47,9229.23,0,UPI
+ORD0009,2026-10-30,Trichy,Oil,Grocery,1,202.69,202.69,0,Cash
+ORD0010,2026-10-11,Trichy,Rice,Grocery,10,52.66,526.6,0,Credit Card
+ORD0011,2026-09-28,Trichy,Bed,Furniture,3,11143.17,33429.51,0,Net Banking
+ORD0012,2026-11-08,Madurai,Bed,Furniture,3,15963.92,47891.76,0,Cash
+ORD0013,2026-09-07,Chennai,Jeans,Clothing,7,2146.53,15025.71,0,Debit Card
+ORD0014,2026-10-19,Salem,Sofa,Furniture,1,39132.35,39132.35,0,Cash
+ORD0015,2026-11-27,Salem,Sugar,Grocery,7,44.46,311.22,0,Cash
+ORD0016,2026-10-04,Salem,T-Shirt,Clothing,5,1083.47,5417.35,0,Net Banking
+ORD0017,2026-11-17,Coimbatore,Shirt,Clothing,9,1643.77,14793.93,0,Net Banking
+ORD0018,2026-09-01,Salem,Wheat,Grocery,6,30.78,184.68,0,Credit Card
+ORD0019,2026-10-01,Chennai,T-Shirt,Clothing,8,377.09,3016.72,0,Net Banking
+ORD0020,2026-09-17,Coimbatore,Table,Furniture,10,4120.45,41204.5,0,UPI
+ORD0021,2026-11-09,Coimbatore,Wheat,Grocery,6,69.81,418.86,0,Net Banking
+ORD0022,2026-10-28,Chennai,Jeans,Clothing,1,908.84,908.84,0,UPI
+ORD0023,2026-11-15,Coimbatore,Laptop,Electronics,1,63313.64,63313.64,0,Cash
+ORD0024,2026-10-13,Chennai,Shirt,Clothing,4,1503.47,6013.88,0,Net Banking
+ORD0025,2026-11-13,Trichy,Jacket,Clothing,4,3460.99,13843.96,4,Credit Card
+ORD0026,2026-10-25,Trichy,Chair,Furniture,2,3693.46,7386.92,2,Cash
+ORD0027,2026-10-02,Coimbatore,Jacket,Clothing,3,1592.51,4777.53,0,UPI
+ORD0028,2026-09-10,Trichy,Laptop,Electronics,9,61085.8,549772.2,0,Cash
+ORD0029,2026-10-01,Coimbatore,Bed,Furniture,7,18589.89,130129.23,0,UPI
+ORD0030,2026-10-19,Chennai,Sofa,Furniture,8,37795.54,302364.32,0,Net Banking
+ORD0031,2026-11-24,Trichy,Jeans,Clothing,1,1304.4,1304.4,0,Net Banking
+ORD0032,2026-09-08,Madurai,Laptop,Electronics,9,58367.1,525303.9,0,Net Banking
+ORD0033,2026-09-21,Chennai,Mobile,Electronics,2,12398.25,24796.5,0,UPI
+ORD0034,2026-10-22,Chennai,T-Shirt,Clothing,7,857.44,6002.08,0,Net Banking
+ORD0035,2026-11-06,Madurai,Oil,Grocery,6,200.46,1202.76,0,Debit Card
+ORD0036,2026-09-17,Madurai,Sofa,Furniture,2,37870.55,75741.1,1,Cash
+ORD0037,2026-11-08,Coimbatore,Oil,Grocery,2,239.99,479.98,0,Credit Card
+ORD0038,2026-10-07,Coimbatore,Sofa,Furniture,9,28350.33,255152.97,9,Credit Card
+ORD0039,2026-11-24,Chennai,Shirt,Clothing,2,673.14,1346.28,0,UPI
+ORD0040,2026-10-05,Madurai,Shirt,Clothing,5,805.4,4027.0,0,Credit Card
+ORD0041,2026-09-07,Chennai,Sofa,Furniture,6,11322.6,67935.6,0,Credit Card
+ORD0042,2026-09-21,Trichy,Chair,Furniture,3,1447.5,4342.5,0,Credit Card
+ORD0043,2026-11-14,Salem,Jacket,Clothing,5,1556.85,7784.25,0,Cash
+ORD0044,2026-10-16,Coimbatore,T-Shirt,Clothing,9,618.31,5564.79,0,Debit Card
+ORD0045,2026-11-19,Coimbatore,Jeans,Clothing,3,2459.55,7378.65,0,Cash
+ORD0046,2026-09-23,Madurai,Table,Furniture,2,4134.45,8268.9,0,Cash
+ORD0047,2026-10-31,Coimbatore,Jacket,Clothing,4,2179.04,8716.16,0,UPI
+ORD0048,2026-10-22,Madurai,Rice,Grocery,5,98.01,490.05,0,Net Banking
+ORD0049,2026-10-22,Salem,Rice,Grocery,5,46.92,234.6,0,Credit Card
+ORD0050,2026-09-05,Chennai,Sofa,Furniture,6,31856.35,191138.1,0,Net Banking
+ORD0051,2026-09-15,Trichy,Shirt,Clothing,7,566.58,3966.06,7,Net Banking
+ORD0052,2026-11-27,Coimbatore,Wheat,Grocery,6,32.8,196.8,0,Cash
+ORD0053,2026-10-09,Salem,Wheat,Grocery,5,43.05,215.25,0,UPI
+ORD0054,2026-10-24,Trichy,Shirt,Clothing,1,1109.11,1109.11,0,UPI
+ORD0055,2026-10-26,Salem,Wheat,Grocery,4,47.67,190.68,0,UPI
+ORD0056,2026-11-24,Chennai,Sugar,Grocery,4,43.74,174.96,0,UPI
+ORD0057,2026-09-26,Coimbatore,Laptop,Electronics,8,44793.7,358349.6,0,Cash
+ORD0058,2026-10-29,Trichy,Jacket,Clothing,4,2584.26,10337.04,1,Cash
+ORD0059,2026-10-25,Coimbatore,Jacket,Clothing,4,1340.61,5362.44,0,Cash
+ORD0060,2026-10-29,Coimbatore,Sofa,Furniture,8,38501.19,308009.52,0,Net Banking
+ORD0061,2026-10-25,Salem,Table,Furniture,8,7949.24,63593.92,0,UPI
+ORD0062,2026-11-21,Madurai,Table,Furniture,2,4196.78,8393.56,0,UPI
+ORD0063,2026-10-05,Madurai,Rice,Grocery,4,48.3,193.2,0,UPI
+ORD0064,2026-11-30,Coimbatore,Keyboard,Electronics,9,1519.0,13671.0,0,Cash
+ORD0065,2026-09-27,Trichy,Chair,Furniture,10,4426.93,44269.3,0,Cash
+ORD0066,2026-10-16,Madurai,Bed,Furniture,9,19840.85,178567.65,0,UPI
+ORD0067,2026-11-02,Coimbatore,Wheat,Grocery,7,49.43,346.01,0,Debit Card
+ORD0068,2026-09-22,Trichy,T-Shirt,Clothing,10,1116.24,11162.4,0,Cash
+ORD0069,2026-09-11,Trichy,Jacket,Clothing,5,1708.84,8544.2,0,UPI
+ORD0070,2026-10-29,Madurai,Wheat,Grocery,7,41.13,287.91,0,Cash
+ORD0071,2026-10-31,Chennai,Headphones,Electronics,2,1509.0,3018.0,0,Cash
+ORD0072,2026-09-04,Coimbatore,T-Shirt,Clothing,4,859.2,3436.8,1,Net Banking
+ORD0073,2026-09-28,Trichy,Sugar,Grocery,10,46.71,467.1,0,Cash
+ORD0074,2026-09-21,Madurai,Mouse,Electronics,5,233.38,1166.9,0,Debit Card
+ORD0075,2026-10-21,Coimbatore,Mouse,Electronics,4,1097.8,4391.2,3,Net Banking
+ORD0076,2026-09-16,Salem,Headphones,Electronics,6,2897.35,17384.1,6,Credit Card
+ORD0077,2026-09-02,Trichy,Chair,Furniture,6,2734.09,16404.54,0,Debit Card
+ORD0078,2026-11-30,Coimbatore,Table,Furniture,5,7870.36,39351.8,0,Net Banking
+ORD0079,2026-11-01,Trichy,Sofa,Furniture,4,19669.14,78676.56,0,Cash
+ORD0080,2026-10-06,Trichy,Jacket,Clothing,7,2795.58,19569.06,0,Debit Card
+ORD0081,2026-10-12,Coimbatore,Table,Furniture,5,4838.6,24193.0,0,Net Banking
+ORD0082,2026-11-29,Madurai,Mouse,Electronics,2,1432.48,2864.96,0,Debit Card
+ORD0083,2026-11-02,Salem,Jacket,Clothing,8,3008.53,24068.24,0,Cash
+ORD0084,2026-09-12,Madurai,Jacket,Clothing,5,3137.0,15685.0,0,Credit Card
+ORD0085,2026-10-31,Salem,Wheat,Grocery,9,69.87,628.83,0,Debit Card
+ORD0086,2026-10-05,Madurai,Oil,Grocery,4,118.1,472.4,0,Net Banking
+ORD0087,2026-11-28,Coimbatore,Jeans,Clothing,5,2055.63,10278.15,0,Net Banking
+ORD0088,2026-11-16,Madurai,Mobile,Electronics,6,20368.63,122211.78,0,Cash
+ORD0089,2026-11-30,Salem,Shirt,Clothing,1,568.27,568.27,0,UPI
+ORD0090,2026-11-21,Trichy,Laptop,Electronics,8,57962.57,463700.56,0,Credit Card
+ORD0091,2026-09-24,Chennai,Wheat,Grocery,2,34.56,69.12,0,Cash
+ORD0092,2026-11-13,Chennai,Jeans,Clothing,5,2178.94,10894.7,2,Cash
+ORD0093,2026-11-11,Trichy,Jacket,Clothing,8,2461.44,19691.52,0,Net Banking
+ORD0094,2026-10-25,Madurai,Mouse,Electronics,2,1448.14,2896.28,0,UPI
+ORD0095,2026-11-20,Coimbatore,Rice,Grocery,3,49.42,148.26,0,UPI
+ORD0096,2026-09-01,Trichy,Bed,Furniture,4,14407.7,57630.8,0,Credit Card
+ORD0097,2026-11-29,Trichy,Mobile,Electronics,10,42336.89,423368.9,0,UPI
+ORD0098,2026-10-25,Chennai,Jeans,Clothing,3,2344.3,7032.9,1,Credit Card
+ORD0099,2026-11-16,Salem,Wheat,Grocery,5,34.97,174.85,0,Credit Card
+ORD0100,2026-11-04,Salem,Bed,Furniture,1,9769.72,9769.72,0,Credit Card
+ORD0101,2026-11-17,Madurai,Laptop,Electronics,10,44156.98,441569.8,0,Cash
+ORD0102,2026-11-26,Madurai,Mobile,Electronics,8,26467.53,211740.24,0,UPI
+ORD0103,2026-11-14,Trichy,Chair,Furniture,7,2880.04,20160.28,0,Cash
+ORD0104,2026-09-21,Madurai,Bed,Furniture,7,14340.79,100385.53,0,Net Banking
+ORD0105,2026-09-05,Trichy,Headphones,Electronics,2,1635.79,3271.58,0,Debit Card
+ORD0106,2026-11-05,Chennai,Bed,Furniture,9,9192.49,82732.41,0,Debit Card
+ORD0107,2026-11-20,Trichy,Mobile,Electronics,3,19346.97,58040.91,0,Debit Card
+ORD0108,2026-11-29,Trichy,Laptop,Electronics,10,73925.87,739258.7,0,UPI
+ORD0109,2026-10-10,Salem,Mouse,Electronics,4,730.39,2921.56,0,Cash
+ORD0110,2026-10-30,Chennai,Jacket,Clothing,5,3811.43,19057.15,0,Credit Card
+ORD0111,2026-10-24,Trichy,Table,Furniture,3,5654.29,16962.87,0,Net Banking
+ORD0112,2026-11-05,Coimbatore,Headphones,Electronics,7,3977.04,27839.28,0,Net Banking
+ORD0113,2026-10-05,Chennai,Sugar,Grocery,10,73.5,735.0,0,Debit Card
+ORD0114,2026-09-20,Trichy,Sofa,Furniture,9,19973.2,179758.8,0,Credit Card
+ORD0115,2026-09-25,Coimbatore,Table,Furniture,7,8848.1,61936.7,6,Debit Card
+ORD0116,2026-11-30,Trichy,Table,Furniture,1,5962.63,5962.63,1,Cash
+ORD0117,2026-10-27,Chennai,Chair,Furniture,7,3889.78,27228.46,0,UPI
+ORD0118,2026-09-10,Trichy,Sugar,Grocery,7,64.93,454.51,0,Credit Card
+ORD0119,2026-11-26,Salem,Sofa,Furniture,8,28803.98,230431.84,0,Cash
+ORD0120,2026-11-19,Chennai,Shirt,Clothing,2,1996.14,3992.28,0,Cash
+ORD0121,2026-11-21,Chennai,Table,Furniture,1,7552.01,7552.01,1,Credit Card
+ORD0122,2026-10-16,Madurai,Table,Furniture,7,3953.58,27675.06,0,UPI
+ORD0123,2026-09-22,Coimbatore,Mouse,Electronics,10,1332.09,13320.9,0,Debit Card
+ORD0124,2026-11-14,Coimbatore,Jacket,Clothing,8,2986.13,23889.04,0,Cash
+ORD0125,2026-10-30,Madurai,T-Shirt,Clothing,6,697.56,4185.36,0,Credit Card
+ORD0126,2026-11-21,Trichy,Wheat,Grocery,4,63.81,255.24,0,Debit Card
+ORD0127,2026-09-14,Coimbatore,Sofa,Furniture,5,27244.36,136221.8,4,Credit Card
+ORD0128,2026-09-02,Salem,Mouse,Electronics,5,1168.72,5843.6,0,UPI
+ORD0129,2026-11-17,Madurai,Jeans,Clothing,3,1855.51,5566.53,0,Cash
+ORD0130,2026-10-10,Trichy,Mouse,Electronics,3,674.32,2022.96,2,Credit Card
+ORD0131,2026-10-24,Coimbatore,Jeans,Clothing,6,2137.07,12822.42,0,Credit Card
+ORD0132,2026-09-22,Madurai,Sofa,Furniture,6,32396.78,194380.68,0,Debit Card
+ORD0133,2026-09-10,Coimbatore,Jacket,Clothing,9,3908.36,35175.24,0,Debit Card
+ORD0134,2026-09-02,Madurai,Keyboard,Electronics,5,1421.46,7107.3,0,Credit Card
+ORD0135,2026-09-14,Coimbatore,Chair,Furniture,9,3478.19,31303.71,0,Net Banking
+ORD0136,2026-09-29,Chennai,Sofa,Furniture,2,29477.18,58954.36,1,Credit Card
+ORD0137,2026-11-03,Chennai,Mobile,Electronics,3,41054.08,123162.24,0,Credit Card
+ORD0138,2026-11-25,Salem,Table,Furniture,2,9083.31,18166.62,0,Net Banking
+ORD0139,2026-10-23,Madurai,Headphones,Electronics,8,1477.71,11821.68,0,Credit Card
+ORD0140,2026-09-13,Madurai,Rice,Grocery,4,63.89,255.56,0,Debit Card
+ORD0141,2026-09-12,Coimbatore,Laptop,Electronics,4,66471.78,265887.12,0,Net Banking
+ORD0142,2026-09-27,Chennai,Jeans,Clothing,4,2182.19,8728.76,0,UPI
+ORD0143,2026-11-16,Chennai,Oil,Grocery,9,248.13,2233.17,0,UPI
+ORD0144,2026-09-15,Chennai,T-Shirt,Clothing,4,622.42,2489.68,0,Cash
+ORD0145,2026-09-23,Madurai,Mobile,Electronics,9,35960.13,323641.17,2,Debit Card
+ORD0146,2026-10-28,Madurai,Keyboard,Electronics,10,1759.6,17596.0,9,Credit Card
+ORD0147,2026-10-29,Chennai,Keyboard,Electronics,7,2618.25,18327.75,0,Debit Card
+ORD0148,2026-10-27,Chennai,Headphones,Electronics,2,3237.34,6474.68,2,Debit Card
+ORD0149,2026-11-16,Salem,Wheat,Grocery,7,50.22,351.54,6,Cash
+ORD0150,2026-11-23,Salem,Jacket,Clothing,4,2464.35,9857.4,0,Debit Card
+ORD0151,2026-10-22,Trichy,Headphones,Electronics,5,2420.44,12102.2,0,UPI
+ORD0152,2026-11-27,Trichy,Laptop,Electronics,2,68270.88,136541.76,0,Credit Card
+ORD0153,2026-09-17,Salem,Mouse,Electronics,9,1443.61,12992.49,0,Cash
+ORD0154,2026-10-23,Madurai,Chair,Furniture,10,4873.59,48735.9,0,Cash
+ORD0155,2026-11-13,Salem,Jeans,Clothing,4,1916.45,7665.8,0,Credit Card
+ORD0156,2026-11-11,Madurai,Headphones,Electronics,7,3083.45,21584.15,0,Net Banking
+ORD0157,2026-11-18,Salem,Mouse,Electronics,5,1407.81,7039.05,3,Credit Card
+ORD0158,2026-10-14,Madurai,Mobile,Electronics,10,40445.19,404451.9,0,Cash
+ORD0159,2026-09-19,Chennai,Mouse,Electronics,7,479.67,3357.69,0,UPI
+ORD0160,2026-10-18,Madurai,Rice,Grocery,3,93.0,279.0,0,Net Banking
+ORD0161,2026-09-07,Chennai,Wheat,Grocery,8,56.48,451.84,0,Debit Card
+ORD0162,2026-10-05,Coimbatore,Headphones,Electronics,5,2434.61,12173.05,0,Net Banking
+ORD0163,2026-11-02,Salem,Rice,Grocery,10,53.23,532.3,4,Credit Card
+ORD0164,2026-09-28,Coimbatore,Sugar,Grocery,1,53.12,53.12,0,Debit Card
+ORD0165,2026-09-23,Coimbatore,Table,Furniture,6,6002.1,36012.6,6,Cash
+ORD0166,2026-10-26,Chennai,Chair,Furniture,10,4448.44,44484.4,0,Debit Card
+ORD0167,2026-11-30,Trichy,Rice,Grocery,6,64.3,385.8,0,Net Banking
+ORD0168,2026-10-29,Madurai,Keyboard,Electronics,4,2611.21,10444.84,0,Debit Card
+ORD0169,2026-11-07,Chennai,Sofa,Furniture,4,32374.14,129496.56,0,UPI
+ORD0170,2026-09-10,Salem,Mouse,Electronics,6,862.94,5177.64,0,UPI
+ORD0171,2026-10-01,Chennai,Shirt,Clothing,10,795.91,7959.1,0,Cash
+ORD0172,2026-09-23,Trichy,Bed,Furniture,10,22984.94,229849.4,0,Net Banking
+ORD0173,2026-10-12,Madurai,Jacket,Clothing,8,1391.2,11129.6,0,Credit Card
+ORD0174,2026-11-15,Chennai,Rice,Grocery,8,58.62,468.96,6,Credit Card
+ORD0175,2026-09-10,Chennai,Bed,Furniture,1,20767.25,20767.25,0,Net Banking
+ORD0176,2026-11-23,Coimbatore,Wheat,Grocery,1,50.05,50.05,0,Credit Card
+ORD0177,2026-09-11,Salem,T-Shirt,Clothing,8,522.97,4183.76,0,Net Banking
+ORD0178,2026-11-06,Salem,Shirt,Clothing,5,1059.28,5296.4,0,Credit Card
+ORD0179,2026-11-26,Salem,Headphones,Electronics,2,796.6,1593.2,0,Debit Card
+ORD0180,2026-10-07,Madurai,Shirt,Clothing,3,622.25,1866.75,0,Credit Card
+ORD0181,2026-11-23,Trichy,T-Shirt,Clothing,7,578.62,4050.34,0,Credit Card
+ORD0182,2026-09-17,Salem,Keyboard,Electronics,1,1771.22,1771.22,0,UPI
+ORD0183,2026-09-28,Madurai,Table,Furniture,3,3812.34,11437.02,0,Credit Card
+ORD0184,2026-09-13,Salem,Headphones,Electronics,10,4443.77,44437.7,7,UPI
+ORD0185,2026-09-21,Coimbatore,Jacket,Clothing,6,1322.34,7934.04,0,UPI
+ORD0186,2026-10-27,Salem,Wheat,Grocery,4,39.36,157.44,0,Debit Card
+ORD0187,2026-09-25,Madurai,Bed,Furniture,7,24927.65,174493.55,0,Debit Card
+ORD0188,2026-09-21,Coimbatore,Shirt,Clothing,8,578.27,4626.16,0,Net Banking
+ORD0189,2026-09-14,Salem,Headphones,Electronics,3,877.44,2632.32,0,Net Banking
+ORD0190,2026-09-19,Trichy,Mobile,Electronics,6,38584.61,231507.66,0,Debit Card
+ORD0191,2026-09-07,Trichy,Oil,Grocery,2,157.92,315.84,0,Cash
+ORD0192,2026-10-11,Chennai,Oil,Grocery,5,120.64,603.2,0,Debit Card
+ORD0193,2026-11-29,Coimbatore,Bed,Furniture,2,21537.66,43075.32,1,UPI
+ORD0194,2026-11-10,Salem,Chair,Furniture,4,4104.69,16418.76,0,Cash
+ORD0195,2026-10-01,Trichy,Chair,Furniture,8,1443.43,11547.44,0,Cash
+ORD0196,2026-11-20,Salem,Jeans,Clothing,1,1295.16,1295.16,0,UPI
+ORD0197,2026-11-13,Trichy,T-Shirt,Clothing,6,771.14,4626.84,5,Net Banking
+ORD0198,2026-11-04,Salem,Keyboard,Electronics,1,2683.33,2683.33,0,Credit Card
+ORD0199,2026-10-03,Chennai,Rice,Grocery,2,60.69,121.38,0,Credit Card
+ORD0200,2026-09-18,Chennai,Sugar,Grocery,3,72.54,217.62,0,Debit Card
+ORD0201,2026-11-29,Trichy,Jeans,Clothing,8,907.27,7258.16,4,Cash
+ORD0202,2026-09-26,Chennai,Sugar,Grocery,9,60.62,545.58,0,Cash
+ORD0203,2026-11-22,Coimbatore,Sugar,Grocery,1,74.49,74.49,0,Credit Card
+ORD0204,2026-10-05,Chennai,Wheat,Grocery,8,65.58,524.64,0,Debit Card
+ORD0205,2026-10-14,Coimbatore,Bed,Furniture,9,16081.63,144734.67,0,Cash
+ORD0206,2026-10-25,Chennai,Table,Furniture,6,6363.8,38182.8,3,Credit Card
+ORD0207,2026-10-10,Trichy,Table,Furniture,6,7518.12,45108.72,0,Credit Card
+ORD0208,2026-11-18,Trichy,Rice,Grocery,7,44.5,311.5,0,UPI
+ORD0209,2026-09-04,Coimbatore,Chair,Furniture,4,1504.92,6019.68,0,Credit Card
+ORD0210,2026-10-17,Trichy,Mouse,Electronics,8,399.47,3195.76,0,Credit Card
+ORD0211,2026-10-27,Chennai,Shirt,Clothing,5,1097.05,5485.25,0,Cash
+ORD0212,2026-09-04,Coimbatore,Bed,Furniture,2,28097.94,56195.88,0,Credit Card
+ORD0213,2026-11-30,Trichy,Shirt,Clothing,8,1540.97,12327.76,0,UPI
+ORD0214,2026-09-10,Trichy,Jacket,Clothing,6,3992.33,23953.98,0,Cash
+ORD0215,2026-11-10,Salem,Sugar,Grocery,3,74.05,222.15,0,Net Banking
+ORD0216,2026-09-29,Chennai,Jeans,Clothing,8,1202.45,9619.6,6,Debit Card
+ORD0217,2026-11-10,Coimbatore,Laptop,Electronics,8,47371.63,378973.04,0,Debit Card
+ORD0218,2026-11-13,Chennai,Shirt,Clothing,8,1463.51,11708.08,0,Net Banking
+ORD0219,2026-10-15,Coimbatore,Jeans,Clothing,1,1535.45,1535.45,0,Net Banking
+ORD0220,2026-09-20,Madurai,Jeans,Clothing,4,1348.52,5394.08,0,Net Banking
+ORD0221,2026-10-07,Chennai,Oil,Grocery,9,195.26,1757.34,0,Credit Card
+ORD0222,2026-11-18,Salem,Mouse,Electronics,10,1033.28,10332.8,0,UPI
+ORD0223,2026-09-22,Salem,Rice,Grocery,1,89.51,89.51,1,UPI
+ORD0224,2026-11-13,Trichy,Keyboard,Electronics,9,2722.49,24502.41,0,Credit Card
+ORD0225,2026-11-01,Coimbatore,Sofa,Furniture,1,23606.32,23606.32,0,Debit Card
+ORD0226,2026-11-01,Trichy,Shirt,Clothing,6,1409.99,8459.94,0,Credit Card
+ORD0227,2026-10-15,Trichy,Shirt,Clothing,2,1272.47,2544.94,0,Debit Card
+ORD0228,2026-09-16,Madurai,Table,Furniture,1,3127.02,3127.02,0,Debit Card
+ORD0229,2026-11-18,Trichy,Jeans,Clothing,10,2182.91,21829.1,0,UPI
+ORD0230,2026-09-21,Trichy,Bed,Furniture,8,27339.66,218717.28,7,Net Banking
+ORD0231,2026-10-29,Coimbatore,Shirt,Clothing,5,572.99,2864.95,0,Debit Card
+ORD0232,2026-10-07,Salem,Laptop,Electronics,5,52237.11,261185.55,0,Debit Card
+ORD0233,2026-10-17,Chennai,Chair,Furniture,4,3281.13,13124.52,0,Credit Card
+ORD0234,2026-09-10,Trichy,Sofa,Furniture,10,34759.34,347593.4,0,Cash
+ORD0235,2026-09-17,Chennai,Sofa,Furniture,6,33846.92,203081.52,0,Credit Card
+ORD0236,2026-09-19,Coimbatore,Chair,Furniture,3,1181.21,3543.63,0,Debit Card
+ORD0237,2026-11-06,Trichy,Jeans,Clothing,10,1357.54,13575.4,0,Debit Card
+ORD0238,2026-11-18,Madurai,Wheat,Grocery,5,58.35,291.75,0,Cash
+ORD0239,2026-10-18,Madurai,Keyboard,Electronics,1,1959.26,1959.26,0,Credit Card
+ORD0240,2026-11-23,Salem,T-Shirt,Clothing,3,825.17,2475.51,0,Net Banking
+ORD0241,2026-10-19,Coimbatore,T-Shirt,Clothing,2,815.31,1630.62,0,Debit Card
+ORD0242,2026-10-11,Trichy,Jacket,Clothing,7,3133.4,21933.8,0,Net Banking
+ORD0243,2026-10-31,Chennai,Jeans,Clothing,8,1753.51,14028.08,0,Credit Card
+ORD0244,2026-09-23,Trichy,Sugar,Grocery,5,67.03,335.15,0,UPI
+ORD0245,2026-10-02,Madurai,Oil,Grocery,5,241.22,1206.1,0,UPI
+ORD0246,2026-11-28,Trichy,Wheat,Grocery,5,43.95,219.75,0,Net Banking
+ORD0247,2026-11-26,Salem,Bed,Furniture,3,26004.3,78012.9,0,Credit Card
+ORD0248,2026-09-11,Madurai,Sofa,Furniture,4,32420.15,129680.6,0,Net Banking
+ORD0249,2026-10-05,Salem,Oil,Grocery,10,116.38,1163.8,0,Cash
+ORD0250,2026-11-25,Salem,Jeans,Clothing,7,889.23,6224.61,0,Debit Card
+ORD0251,2026-09-13,Coimbatore,Mouse,Electronics,3,1471.28,4413.84,0,Debit Card
+ORD0252,2026-11-01,Coimbatore,Sugar,Grocery,1,51.42,51.42,0,Cash
+ORD0253,2026-11-23,Salem,T-Shirt,Clothing,3,1121.91,3365.73,0,UPI
+ORD0254,2026-09-05,Trichy,Table,Furniture,5,9492.87,47464.35,0,Cash
+ORD0255,2026-10-09,Salem,Headphones,Electronics,9,1780.53,16024.77,0,UPI
+ORD0256,2026-11-04,Trichy,Oil,Grocery,6,221.32,1327.92,0,Debit Card
+ORD0257,2026-11-22,Madurai,T-Shirt,Clothing,5,962.96,4814.8,0,UPI
+ORD0258,2026-09-23,Salem,Bed,Furniture,2,19336.17,38672.34,0,Cash
+ORD0259,2026-09-24,Coimbatore,Sofa,Furniture,1,38074.76,38074.76,0,UPI
+ORD0260,2026-10-28,Madurai,Sugar,Grocery,10,63.3,633.0,6,UPI
+ORD0261,2026-09-08,Chennai,Sofa,Furniture,9,14791.5,133123.5,0,Credit Card
+ORD0262,2026-11-28,Chennai,Sugar,Grocery,4,64.59,258.36,0,Debit Card
+ORD0263,2026-09-20,Trichy,Wheat,Grocery,8,58.08,464.64,0,UPI
+ORD0264,2026-10-02,Salem,Mouse,Electronics,6,780.77,4684.62,5,Cash
+ORD0265,2026-09-08,Salem,Jeans,Clothing,9,1079.71,9717.39,0,UPI
+ORD0266,2026-11-14,Trichy,Mouse,Electronics,1,779.13,779.13,0,Net Banking
+ORD0267,2026-10-24,Trichy,Mouse,Electronics,5,801.09,4005.45,0,Debit Card
+ORD0268,2026-10-03,Chennai,T-Shirt,Clothing,6,340.76,2044.56,0,Net Banking
+ORD0269,2026-09-08,Chennai,Chair,Furniture,3,2148.36,6445.08,0,Debit Card
+ORD0270,2026-10-18,Trichy,Bed,Furniture,9,16264.2,146377.8,6,Cash
+ORD0271,2026-09-23,Salem,Table,Furniture,4,7822.87,31291.48,0,Cash
+ORD0272,2026-10-09,Trichy,Bed,Furniture,4,26113.93,104455.72,0,UPI
+ORD0273,2026-10-06,Coimbatore,Laptop,Electronics,7,67379.13,471653.91,0,Cash
+ORD0274,2026-10-01,Coimbatore,Laptop,Electronics,8,58757.77,470062.16,0,Cash
+ORD0275,2026-10-02,Chennai,Bed,Furniture,4,13155.46,52621.84,0,Cash
+ORD0276,2026-09-18,Salem,Oil,Grocery,10,222.37,2223.7,0,Net Banking
+ORD0277,2026-11-26,Madurai,Shirt,Clothing,9,1814.39,16329.51,0,Credit Card
+ORD0278,2026-10-06,Chennai,Jacket,Clothing,1,2756.38,2756.38,0,Debit Card
+ORD0279,2026-11-07,Madurai,Bed,Furniture,7,11282.79,78979.53,0,Net Banking
+ORD0280,2026-10-31,Coimbatore,Shirt,Clothing,3,1786.31,5358.93,0,Cash
+ORD0281,2026-11-11,Trichy,Table,Furniture,5,5107.35,25536.75,0,Cash
+ORD0282,2026-10-28,Madurai,Mouse,Electronics,4,1141.96,4567.84,4,Net Banking
+ORD0283,2026-11-17,Chennai,Mobile,Electronics,10,38162.77,381627.7,0,Net Banking
+ORD0284,2026-09-28,Trichy,Shirt,Clothing,1,954.78,954.78,0,UPI
+ORD0285,2026-09-16,Trichy,Jeans,Clothing,4,1474.27,5897.08,0,Credit Card
+ORD0286,2026-10-19,Trichy,Sugar,Grocery,9,50.46,454.14,0,Debit Card
+ORD0287,2026-09-13,Trichy,Oil,Grocery,7,155.61,1089.27,7,UPI
+ORD0288,2026-09-19,Chennai,Wheat,Grocery,4,41.81,167.24,0,Debit Card
+ORD0289,2026-11-12,Coimbatore,Sofa,Furniture,8,17719.8,141758.4,0,Debit Card
+ORD0290,2026-10-29,Coimbatore,Oil,Grocery,9,120.99,1088.91,0,Net Banking
+ORD0291,2026-11-22,Chennai,Laptop,Electronics,1,72807.52,72807.52,0,Debit Card
+ORD0292,2026-09-18,Coimbatore,Mobile,Electronics,9,10319.95,92879.55,0,Cash
+ORD0293,2026-11-19,Salem,Bed,Furniture,9,8346.1,75114.9,0,Cash
+ORD0294,2026-09-03,Salem,Sugar,Grocery,7,40.69,284.83,0,UPI
+ORD0295,2026-09-14,Chennai,Jeans,Clothing,9,1126.28,10136.52,0,Credit Card
+ORD0296,2026-10-05,Trichy,Headphones,Electronics,8,4816.84,38534.72,0,UPI
+ORD0297,2026-10-09,Chennai,Laptop,Electronics,7,51211.13,358477.91,0,Cash
+ORD0298,2026-11-21,Chennai,T-Shirt,Clothing,7,749.87,5249.09,0,Credit Card
+ORD0299,2026-11-12,Chennai,Mobile,Electronics,10,17399.6,173996.0,0,Cash
+ORD0300,2026-09-10,Madurai,Mobile,Electronics,6,42506.82,255040.92,2,Net Banking
+ORD0301,2026-09-19,Trichy,Headphones,Electronics,4,1231.03,4924.12,0,Debit Card
+ORD0302,2026-11-26,Salem,Wheat,Grocery,3,60.22,180.66,0,Cash
+ORD0303,2026-11-04,Madurai,Laptop,Electronics,2,52483.53,104967.06,0,Net Banking
+ORD0304,2026-11-16,Trichy,Rice,Grocery,8,78.05,624.4,0,Credit Card
+ORD0305,2026-11-10,Trichy,Table,Furniture,7,7437.56,52062.92,5,Credit Card
+ORD0306,2026-10-02,Chennai,Headphones,Electronics,3,1193.99,3581.97,0,Credit Card
+ORD0307,2026-10-17,Chennai,Laptop,Electronics,8,72718.41,581747.28,0,Credit Card
+ORD0308,2026-09-14,Coimbatore,Mobile,Electronics,9,25084.28,225758.52,0,Debit Card
+ORD0309,2026-09-14,Chennai,Headphones,Electronics,10,2993.99,29939.9,0,Credit Card
+ORD0310,2026-10-20,Chennai,Wheat,Grocery,2,45.51,91.02,0,Net Banking
+ORD0311,2026-10-02,Salem,Jacket,Clothing,5,1674.6,8373.0,0,Debit Card
+ORD0312,2026-09-19,Chennai,Jacket,Clothing,5,1972.69,9863.45,0,Cash
+ORD0313,2026-10-17,Madurai,Jacket,Clothing,4,2862.66,11450.64,0,UPI
+ORD0314,2026-10-09,Chennai,Sofa,Furniture,7,35248.4,246738.8,0,Credit Card
+ORD0315,2026-10-27,Madurai,Table,Furniture,10,4403.48,44034.8,0,UPI
+ORD0316,2026-11-01,Madurai,Jacket,Clothing,5,3912.43,19562.15,0,Debit Card
+ORD0317,2026-11-13,Coimbatore,Wheat,Grocery,7,41.21,288.47,0,Net Banking
+ORD0318,2026-09-26,Salem,T-Shirt,Clothing,8,1157.7,9261.6,0,UPI
+ORD0319,2026-10-27,Madurai,Keyboard,Electronics,3,2182.44,6547.32,0,UPI
+ORD0320,2026-10-03,Coimbatore,Bed,Furniture,10,9627.23,96272.3,0,Debit Card
+ORD0321,2026-11-08,Salem,Chair,Furniture,6,4162.88,24977.28,0,Net Banking
+ORD0322,2026-11-16,Chennai,Mobile,Electronics,6,33016.06,198096.36,0,Net Banking
+ORD0323,2026-09-06,Salem,Sofa,Furniture,7,38971.5,272800.5,1,Credit Card
+ORD0324,2026-09-29,Salem,Jacket,Clothing,8,2247.53,17980.24,0,Net Banking
+ORD0325,2026-11-28,Salem,Shirt,Clothing,8,1996.55,15972.4,7,Cash
+ORD0326,2026-09-15,Coimbatore,Sugar,Grocery,4,53.72,214.88,0,Credit Card
+ORD0327,2026-10-31,Chennai,Bed,Furniture,5,15016.01,75080.05,1,Cash
+ORD0328,2026-10-14,Chennai,Jeans,Clothing,9,1677.19,15094.71,0,Net Banking
+ORD0329,2026-10-25,Trichy,Jacket,Clothing,3,2963.33,8889.99,0,Debit Card
+ORD0330,2026-10-21,Chennai,Jacket,Clothing,7,2858.17,20007.19,2,UPI
+ORD0331,2026-10-06,Chennai,Mouse,Electronics,6,443.05,2658.3,0,Cash
+ORD0332,2026-10-04,Trichy,Wheat,Grocery,10,54.45,544.5,6,Debit Card
+ORD0333,2026-11-19,Coimbatore,Rice,Grocery,6,80.33,481.98,3,Cash
+ORD0334,2026-09-24,Madurai,Jacket,Clothing,3,2371.07,7113.21,0,Debit Card
+ORD0335,2026-09-24,Trichy,Jeans,Clothing,3,1632.39,4897.17,0,Debit Card
+ORD0336,2026-11-19,Chennai,Rice,Grocery,4,69.08,276.32,0,Net Banking
+ORD0337,2026-11-04,Trichy,Bed,Furniture,8,17143.87,137150.96,0,Cash
+ORD0338,2026-11-12,Chennai,Shirt,Clothing,4,549.04,2196.16,0,UPI
+ORD0339,2026-10-29,Salem,Chair,Furniture,5,3290.86,16454.3,0,Credit Card
+ORD0340,2026-11-09,Chennai,Table,Furniture,2,9918.21,19836.42,0,UPI
+ORD0341,2026-10-09,Chennai,Sofa,Furniture,2,20457.31,40914.62,0,Cash
+ORD0342,2026-10-01,Coimbatore,Wheat,Grocery,3,36.64,109.92,0,UPI
+ORD0343,2026-09-08,Salem,Sugar,Grocery,3,63.87,191.61,0,Credit Card
+ORD0344,2026-10-08,Salem,Rice,Grocery,7,48.14,336.98,0,Credit Card
+ORD0345,2026-11-23,Coimbatore,Jeans,Clothing,6,1048.61,6291.66,0,Debit Card
+ORD0346,2026-11-02,Coimbatore,Wheat,Grocery,2,45.01,90.02,0,Cash
+ORD0347,2026-10-22,Salem,Sugar,Grocery,8,58.19,465.52,0,Cash
+ORD0348,2026-09-12,Trichy,Rice,Grocery,7,87.74,614.18,0,Debit Card
+ORD0349,2026-09-28,Trichy,Sugar,Grocery,6,73.13,438.78,0,UPI
+ORD0350,2026-11-12,Trichy,Rice,Grocery,8,42.76,342.08,3,Debit Card
+ORD0351,2026-10-29,Chennai,Table,Furniture,3,9965.55,29896.65,0,Credit Card
+ORD0352,2026-09-21,Madurai,Headphones,Electronics,6,1626.75,9760.5,0,UPI
+ORD0353,2026-09-07,Trichy,Oil,Grocery,2,164.38,328.76,0,Cash
+ORD0354,2026-09-28,Trichy,Mobile,Electronics,9,30778.78,277009.02,0,Cash
+ORD0355,2026-09-02,Madurai,Keyboard,Electronics,8,2235.08,17880.64,7,Cash
+ORD0356,2026-09-14,Chennai,Sugar,Grocery,3,75.24,225.72,0,UPI
+ORD0357,2026-11-22,Coimbatore,Mouse,Electronics,10,932.28,9322.8,0,Debit Card
+ORD0358,2026-10-15,Coimbatore,Jacket,Clothing,8,2925.01,23400.08,0,Cash
+ORD0359,2026-09-13,Coimbatore,Mouse,Electronics,6,1149.01,6894.06,0,Credit Card
+ORD0360,2026-09-18,Coimbatore,Rice,Grocery,10,54.89,548.9,0,Net Banking
+ORD0361,2026-10-07,Chennai,Oil,Grocery,9,177.66,1598.94,0,Debit Card
+ORD0362,2026-10-08,Chennai,Jacket,Clothing,4,2280.48,9121.92,0,Net Banking
+ORD0363,2026-09-10,Salem,Headphones,Electronics,3,4702.66,14107.98,0,Net Banking
+ORD0364,2026-10-24,Madurai,Jacket,Clothing,2,3872.47,7744.94,1,Cash
+ORD0365,2026-10-04,Coimbatore,Laptop,Electronics,7,72947.2,510630.4,0,Net Banking
+ORD0366,2026-10-24,Trichy,Chair,Furniture,9,3562.15,32059.35,0,Credit Card
+ORD0367,2026-09-11,Madurai,Mouse,Electronics,3,1397.2,4191.6,0,Debit Card
+ORD0368,2026-11-15,Chennai,Wheat,Grocery,4,59.2,236.8,1,Debit Card
+ORD0369,2026-09-15,Trichy,Headphones,Electronics,3,3497.36,10492.08,3,UPI
+ORD0370,2026-11-29,Chennai,Jacket,Clothing,9,3868.45,34816.05,0,Credit Card
+ORD0371,2026-09-22,Madurai,Shirt,Clothing,2,1599.4,3198.8,0,Cash
+ORD0372,2026-10-13,Trichy,Rice,Grocery,10,55.78,557.8,0,Debit Card
+ORD0373,2026-10-29,Salem,Rice,Grocery,10,69.98,699.8,0,UPI
+ORD0374,2026-10-03,Chennai,Mobile,Electronics,1,35927.3,35927.3,1,UPI
+ORD0375,2026-09-06,Trichy,Wheat,Grocery,3,66.81,200.43,0,Cash
+ORD0376,2026-11-10,Trichy,Shirt,Clothing,6,872.39,5234.34,0,Cash
+ORD0377,2026-11-13,Madurai,Mouse,Electronics,1,1075.32,1075.32,0,Net Banking
+ORD0378,2026-09-06,Trichy,Keyboard,Electronics,5,2665.08,13325.4,0,Net Banking
+ORD0379,2026-10-29,Chennai,Oil,Grocery,5,143.74,718.7,0,UPI
+ORD0380,2026-10-30,Madurai,Table,Furniture,9,7859.71,70737.39,0,UPI
+ORD0381,2026-09-20,Chennai,Chair,Furniture,6,1931.99,11591.94,0,Cash
+ORD0382,2026-10-13,Chennai,Sofa,Furniture,9,13118.47,118066.23,0,Debit Card
+ORD0383,2026-11-02,Chennai,Shirt,Clothing,4,639.54,2558.16,0,Net Banking
+ORD0384,2026-10-23,Madurai,Chair,Furniture,9,3323.08,29907.72,7,Cash
+ORD0385,2026-11-15,Salem,Keyboard,Electronics,3,2156.11,6468.33,0,Credit Card
+ORD0386,2026-10-11,Trichy,Sugar,Grocery,4,58.11,232.44,2,UPI
+ORD0387,2026-11-14,Chennai,T-Shirt,Clothing,8,447.94,3583.52,0,Cash
+ORD0388,2026-11-08,Madurai,Jacket,Clothing,5,2063.26,10316.3,0,Cash
+ORD0389,2026-09-21,Madurai,Mobile,Electronics,6,39257.37,235544.22,6,UPI
+ORD0390,2026-10-16,Trichy,Headphones,Electronics,3,1670.75,5012.25,2,Debit Card
+ORD0391,2026-11-11,Salem,T-Shirt,Clothing,3,715.84,2147.52,1,UPI
+ORD0392,2026-09-17,Coimbatore,Sofa,Furniture,2,30588.56,61177.12,0,Credit Card
+ORD0393,2026-09-10,Chennai,Mobile,Electronics,8,41587.36,332698.88,0,Cash
+ORD0394,2026-10-13,Chennai,Keyboard,Electronics,10,626.59,6265.9,0,Debit Card
+ORD0395,2026-11-03,Chennai,Bed,Furniture,4,11801.76,47207.04,0,Credit Card
+ORD0396,2026-10-06,Trichy,T-Shirt,Clothing,10,852.7,8527.0,0,Credit Card
+ORD0397,2026-11-03,Trichy,Chair,Furniture,7,1350.89,9456.23,2,Net Banking
+ORD0398,2026-10-02,Salem,Keyboard,Electronics,6,2454.79,14728.74,0,Debit Card
+ORD0399,2026-10-15,Salem,Wheat,Grocery,1,40.82,40.82,0,UPI
+ORD0400,2026-09-04,Madurai,Keyboard,Electronics,10,1823.58,18235.8,0,UPI
+ORD0401,2026-09-13,Coimbatore,Shirt,Clothing,1,1300.53,1300.53,0,UPI
+ORD0402,2026-11-13,Trichy,Oil,Grocery,10,126.42,1264.2,0,Credit Card
+ORD0403,2026-11-15,Chennai,Oil,Grocery,4,184.47,737.88,0,Debit Card
+ORD0404,2026-11-09,Madurai,Jacket,Clothing,1,1306.3,1306.3,0,UPI
+ORD0405,2026-09-03,Salem,Chair,Furniture,10,2326.94,23269.4,0,UPI
+ORD0406,2026-10-14,Coimbatore,Rice,Grocery,10,41.31,413.1,0,UPI
+ORD0407,2026-09-15,Salem,Rice,Grocery,7,62.42,436.94,0,Credit Card
+ORD0408,2026-10-09,Madurai,Jeans,Clothing,7,2045.0,14315.0,0,Debit Card
+ORD0409,2026-11-23,Madurai,Shirt,Clothing,10,834.86,8348.6,0,Debit Card
+ORD0410,2026-10-10,Madurai,Jeans,Clothing,10,2039.01,20390.1,0,Net Banking
+ORD0411,2026-09-05,Coimbatore,Oil,Grocery,2,195.95,391.9,0,UPI
+ORD0412,2026-10-13,Chennai,Shirt,Clothing,3,1973.57,5920.71,0,Cash
+ORD0413,2026-11-30,Madurai,Chair,Furniture,4,2060.85,8243.4,0,Credit Card
+ORD0414,2026-10-03,Chennai,Laptop,Electronics,7,50437.48,353062.36,0,Debit Card
+ORD0415,2026-11-03,Trichy,Wheat,Grocery,8,34.06,272.48,0,Net Banking
+ORD0416,2026-11-23,Coimbatore,Jacket,Clothing,1,1406.39,1406.39,0,Credit Card
+ORD0417,2026-10-04,Chennai,Headphones,Electronics,7,1265.47,8858.29,0,Cash
+ORD0418,2026-11-10,Chennai,Wheat,Grocery,7,58.18,407.26,0,UPI
+ORD0419,2026-11-17,Trichy,T-Shirt,Clothing,4,391.13,1564.52,0,Debit Card
+ORD0420,2026-11-29,Salem,Sugar,Grocery,2,51.9,103.8,2,UPI
+ORD0421,2026-09-07,Madurai,Keyboard,Electronics,10,719.07,7190.7,0,Cash
+ORD0422,2026-09-04,Coimbatore,Shirt,Clothing,8,1965.59,15724.72,0,Credit Card
+ORD0423,2026-10-21,Trichy,Sofa,Furniture,9,12734.11,114606.99,0,Credit Card
+ORD0424,2026-10-19,Madurai,Jacket,Clothing,8,1324.93,10599.44,0,UPI
+ORD0425,2026-10-05,Salem,Mobile,Electronics,2,36328.23,72656.46,2,Net Banking
+ORD0426,2026-10-23,Salem,T-Shirt,Clothing,9,1056.72,9510.48,0,Net Banking
+ORD0427,2026-11-27,Trichy,Jacket,Clothing,7,2036.79,14257.53,0,Cash
+ORD0428,2026-11-04,Salem,T-Shirt,Clothing,8,1154.33,9234.64,0,UPI
+ORD0429,2026-09-28,Coimbatore,T-Shirt,Clothing,7,681.04,4767.28,0,UPI
+ORD0430,2026-11-16,Madurai,Rice,Grocery,9,45.22,406.98,0,Credit Card
+ORD0431,2026-10-06,Salem,Chair,Furniture,10,4146.2,41462.0,0,Debit Card
+ORD0432,2026-09-15,Trichy,Jeans,Clothing,10,1763.21,17632.1,0,Cash
+ORD0433,2026-09-14,Salem,Headphones,Electronics,6,4403.64,26421.84,0,Credit Card
+ORD0434,2026-10-20,Trichy,Chair,Furniture,7,1688.8,11821.6,5,Debit Card
+ORD0435,2026-09-05,Trichy,Oil,Grocery,8,107.39,859.12,0,Credit Card
+ORD0436,2026-09-03,Madurai,Sugar,Grocery,8,51.21,409.68,0,Cash
+ORD0437,2026-09-30,Coimbatore,Wheat,Grocery,6,60.96,365.76,0,Debit Card
+ORD0438,2026-11-17,Chennai,Jacket,Clothing,7,1791.89,12543.23,0,Net Banking
+ORD0439,2026-10-18,Chennai,T-Shirt,Clothing,9,580.01,5220.09,0,Net Banking
+ORD0440,2026-11-12,Chennai,Jeans,Clothing,4,2287.81,9151.24,0,UPI
+ORD0441,2026-09-05,Trichy,Headphones,Electronics,5,3670.85,18354.25,0,Debit Card
+ORD0442,2026-11-04,Trichy,Laptop,Electronics,8,44677.52,357420.16,0,UPI
+ORD0443,2026-10-31,Salem,Sugar,Grocery,5,46.54,232.7,0,Cash
+ORD0444,2026-10-07,Chennai,Chair,Furniture,10,1651.63,16516.3,0,UPI
+ORD0445,2026-09-29,Coimbatore,Shirt,Clothing,9,1477.38,13296.42,1,Debit Card
+ORD0446,2026-09-17,Coimbatore,Mobile,Electronics,5,18833.67,94168.35,0,Credit Card
+ORD0447,2026-10-25,Trichy,Wheat,Grocery,8,40.08,320.64,0,Net Banking
+ORD0448,2026-11-19,Trichy,Laptop,Electronics,6,55460.55,332763.3,0,Net Banking
+ORD0449,2026-11-17,Madurai,Rice,Grocery,6,68.9,413.4,0,Credit Card
+ORD0450,2026-10-06,Madurai,Oil,Grocery,4,122.49,489.96,0,Net Banking
+ORD0451,2026-10-22,Madurai,T-Shirt,Clothing,5,889.86,4449.3,0,Debit Card
+ORD0452,2026-10-22,Trichy,Mouse,Electronics,10,1120.49,11204.9,0,Credit Card
+ORD0453,2026-09-29,Salem,Sofa,Furniture,3,25219.45,75658.35,0,Net Banking
+ORD0454,2026-09-24,Madurai,Keyboard,Electronics,5,819.86,4099.3,0,Net Banking
+ORD0455,2026-09-24,Madurai,Mobile,Electronics,5,22434.92,112174.6,0,Credit Card
+ORD0456,2026-10-18,Madurai,Wheat,Grocery,8,64.05,512.4,2,Debit Card
+ORD0457,2026-09-25,Salem,Keyboard,Electronics,7,1824.6,12772.2,7,UPI
+ORD0458,2026-09-18,Coimbatore,Wheat,Grocery,8,69.49,555.92,3,Cash
+ORD0459,2026-11-02,Madurai,Shirt,Clothing,1,1451.75,1451.75,0,UPI
+ORD0460,2026-09-22,Salem,Jacket,Clothing,2,3398.59,6797.18,2,Debit Card
+ORD0461,2026-10-22,Trichy,Bed,Furniture,9,8102.72,72924.48,0,Credit Card
+ORD0462,2026-09-02,Madurai,T-Shirt,Clothing,4,909.07,3636.28,0,Credit Card
+ORD0463,2026-10-10,Coimbatore,Keyboard,Electronics,5,1758.34,8791.7,0,Cash
+ORD0464,2026-10-09,Madurai,Sofa,Furniture,3,23009.96,69029.88,0,Debit Card
+ORD0465,2026-10-16,Coimbatore,Jacket,Clothing,4,1253.55,5014.2,0,UPI
+ORD0466,2026-09-28,Chennai,T-Shirt,Clothing,1,629.93,629.93,0,Credit Card
+ORD0467,2026-11-08,Salem,Mouse,Electronics,2,1493.08,2986.16,0,Cash
+ORD0468,2026-09-07,Chennai,Bed,Furniture,9,16365.58,147290.22,0,UPI
+ORD0469,2026-09-27,Chennai,Wheat,Grocery,9,56.47,508.23,0,Net Banking
+ORD0470,2026-11-29,Coimbatore,Chair,Furniture,10,3046.34,30463.4,2,Cash
+ORD0471,2026-11-03,Coimbatore,Shirt,Clothing,4,1747.25,6989.0,0,Debit Card
+ORD0472,2026-10-08,Coimbatore,Mouse,Electronics,4,845.26,3381.04,0,Debit Card
+ORD0473,2026-10-13,Coimbatore,Laptop,Electronics,2,61865.33,123730.66,0,Debit Card
+ORD0474,2026-09-20,Chennai,Laptop,Electronics,4,71191.18,284764.72,0,Credit Card
+ORD0475,2026-10-04,Trichy,Laptop,Electronics,1,67527.14,67527.14,0,Credit Card
+ORD0476,2026-11-26,Madurai,Chair,Furniture,1,1379.99,1379.99,1,UPI
+ORD0477,2026-10-13,Madurai,Sofa,Furniture,2,36354.27,72708.54,0,Credit Card
+ORD0478,2026-09-24,Chennai,Bed,Furniture,5,29170.82,145854.1,0,Debit Card
+ORD0479,2026-10-24,Coimbatore,Mobile,Electronics,1,34365.95,34365.95,0,UPI
+ORD0480,2026-09-14,Trichy,Bed,Furniture,7,11987.73,83914.11,0,Net Banking
+ORD0481,2026-09-04,Coimbatore,Bed,Furniture,7,10484.62,73392.34,0,Cash
+ORD0482,2026-10-04,Madurai,Mouse,Electronics,10,1197.79,11977.9,0,UPI
+ORD0483,2026-11-25,Madurai,Keyboard,Electronics,4,2154.28,8617.12,0,Debit Card
+ORD0484,2026-09-20,Salem,Laptop,Electronics,3,60735.95,182207.85,0,Debit Card
+ORD0485,2026-11-03,Coimbatore,Keyboard,Electronics,6,1301.58,7809.48,0,Cash
+ORD0486,2026-11-04,Coimbatore,Bed,Furniture,2,25976.27,51952.54,0,Net Banking
+ORD0487,2026-10-28,Chennai,Bed,Furniture,8,14953.35,119626.8,0,Cash
+ORD0488,2026-09-14,Trichy,Chair,Furniture,1,3228.52,3228.52,0,Net Banking
+ORD0489,2026-11-19,Madurai,Jacket,Clothing,6,3860.99,23165.94,0,UPI
+ORD0490,2026-10-29,Madurai,Sofa,Furniture,2,31477.41,62954.82,1,Cash
+ORD0491,2026-10-14,Madurai,Sugar,Grocery,1,68.08,68.08,0,Debit Card
+ORD0492,2026-09-18,Trichy,Headphones,Electronics,4,3248.83,12995.32,4,UPI
+ORD0493,2026-10-29,Coimbatore,Rice,Grocery,1,85.43,85.43,0,Net Banking
+ORD0494,2026-09-16,Trichy,Table,Furniture,1,9710.84,9710.84,0,Cash
+ORD0495,2026-11-10,Trichy,Table,Furniture,3,7534.54,22603.62,0,UPI
+ORD0496,2026-09-14,Trichy,Wheat,Grocery,10,46.75,467.5,0,UPI
+ORD0497,2026-10-06,Trichy,Sugar,Grocery,3,58.11,174.33,3,Net Banking
+ORD0498,2026-10-09,Salem,Oil,Grocery,10,130.13,1301.3,0,Credit Card
+ORD0499,2026-11-26,Coimbatore,Shirt,Clothing,6,1565.53,9393.18,0,Net Banking
+ORD0500,2026-11-13,Trichy,Wheat,Grocery,9,62.33,560.97,7,UPI
+ORD0501,2026-09-07,Chennai,Shirt,Clothing,3,1625.28,4875.84,0,Credit Card
+ORD0502,2026-09-19,Chennai,Oil,Grocery,1,213.04,213.04,0,Debit Card
+ORD0503,2026-09-14,Salem,Jacket,Clothing,5,1865.27,9326.35,0,Cash
+ORD0504,2026-10-19,Trichy,Sofa,Furniture,1,38975.0,38975.0,1,UPI
+ORD0505,2026-11-19,Trichy,Shirt,Clothing,9,1632.66,14693.94,0,UPI
+ORD0506,2026-09-25,Madurai,Table,Furniture,2,9867.63,19735.26,0,UPI
+ORD0507,2026-11-05,Chennai,Chair,Furniture,9,2714.03,24426.27,0,UPI
+ORD0508,2026-11-14,Madurai,Headphones,Electronics,3,2598.49,7795.47,2,Net Banking
+ORD0509,2026-09-07,Salem,Wheat,Grocery,9,61.6,554.4,0,Credit Card
+ORD0510,2026-11-07,Coimbatore,T-Shirt,Clothing,3,1007.63,3022.89,0,Net Banking
+ORD0511,2026-10-22,Chennai,Oil,Grocery,6,232.51,1395.06,0,Credit Card
+ORD0512,2026-09-28,Salem,Chair,Furniture,6,1458.89,8753.34,0,Net Banking
+ORD0513,2026-11-19,Coimbatore,Headphones,Electronics,2,2216.18,4432.36,0,Net Banking
+ORD0514,2026-10-07,Chennai,Wheat,Grocery,5,49.47,247.35,0,UPI
+ORD0515,2026-10-12,Salem,Laptop,Electronics,9,41695.79,375262.11,0,Cash
+ORD0516,2026-09-27,Coimbatore,Chair,Furniture,7,1822.32,12756.24,0,Cash
+ORD0517,2026-11-27,Coimbatore,Keyboard,Electronics,1,2292.17,2292.17,1,UPI
+ORD0518,2026-10-03,Salem,Mouse,Electronics,5,1268.11,6340.55,0,Debit Card
+ORD0519,2026-11-20,Trichy,Sofa,Furniture,2,10506.73,21013.46,0,Net Banking
+ORD0520,2026-09-09,Salem,Laptop,Electronics,9,49308.01,443772.09,5,Net Banking
+ORD0521,2026-09-12,Madurai,Bed,Furniture,1,16692.49,16692.49,0,Net Banking
+ORD0522,2026-09-29,Coimbatore,Sofa,Furniture,3,38804.03,116412.09,0,Credit Card
+ORD0523,2026-09-02,Salem,T-Shirt,Clothing,10,337.6,3376.0,0,Net Banking
+ORD0524,2026-11-10,Chennai,Oil,Grocery,6,212.24,1273.44,0,Net Banking
+ORD0525,2026-09-19,Coimbatore,Jeans,Clothing,5,1848.7,9243.5,0,UPI
+ORD0526,2026-11-25,Salem,Mouse,Electronics,9,799.64,7196.76,2,Credit Card
+ORD0527,2026-09-13,Coimbatore,Sofa,Furniture,4,20714.15,82856.6,1,UPI
+ORD0528,2026-10-11,Trichy,Sofa,Furniture,5,28490.27,142451.35,0,UPI
+ORD0529,2026-11-12,Salem,Sugar,Grocery,3,78.35,235.05,1,UPI
+ORD0530,2026-11-22,Trichy,Sugar,Grocery,6,45.37,272.22,0,Debit Card
+ORD0531,2026-10-28,Madurai,Wheat,Grocery,3,52.07,156.21,0,Cash
+ORD0532,2026-10-06,Coimbatore,Shirt,Clothing,2,1600.32,3200.64,0,Cash
+ORD0533,2026-11-04,Chennai,Table,Furniture,9,9250.43,83253.87,0,Net Banking
+ORD0534,2026-10-31,Coimbatore,Wheat,Grocery,10,38.93,389.3,0,Credit Card
+ORD0535,2026-09-18,Trichy,Keyboard,Electronics,1,1409.66,1409.66,0,Net Banking
+ORD0536,2026-11-27,Coimbatore,Jacket,Clothing,10,1645.82,16458.2,0,UPI
+ORD0537,2026-11-01,Madurai,Mobile,Electronics,4,36651.53,146606.12,3,UPI
+ORD0538,2026-09-06,Coimbatore,Wheat,Grocery,8,48.79,390.32,0,Cash
+ORD0539,2026-11-23,Madurai,Mouse,Electronics,5,1023.64,5118.2,0,Credit Card
+ORD0540,2026-11-14,Salem,Jacket,Clothing,6,3030.29,18181.74,0,Cash
+ORD0541,2026-11-06,Madurai,Table,Furniture,6,6130.97,36785.82,0,Credit Card
+ORD0542,2026-11-02,Trichy,Mouse,Electronics,8,1346.64,10773.12,0,Cash
+ORD0543,2026-11-05,Madurai,Jeans,Clothing,6,1117.74,6706.44,0,Cash
+ORD0544,2026-11-24,Coimbatore,Sofa,Furniture,8,31607.67,252861.36,0,Debit Card
+ORD0545,2026-09-27,Salem,Jacket,Clothing,1,1262.85,1262.85,1,UPI
+ORD0546,2026-11-20,Salem,Mouse,Electronics,3,390.92,1172.76,0,UPI
+ORD0547,2026-11-06,Trichy,Headphones,Electronics,4,4762.64,19050.56,0,Debit Card
+ORD0548,2026-11-01,Coimbatore,Jacket,Clothing,10,2882.35,28823.5,0,UPI
+ORD0549,2026-11-19,Salem,Oil,Grocery,6,208.63,1251.78,0,Net Banking
+ORD0550,2026-11-15,Chennai,Jacket,Clothing,2,2279.29,4558.58,2,UPI
+ORD0551,2026-11-17,Chennai,Jacket,Clothing,10,3724.5,37245.0,9,Net Banking
+ORD0552,2026-09-16,Chennai,Table,Furniture,9,9215.88,82942.92,0,Debit Card
+ORD0553,2026-11-06,Trichy,Rice,Grocery,7,81.86,573.02,0,Debit Card
+ORD0554,2026-10-19,Madurai,Keyboard,Electronics,8,834.71,6677.68,0,Cash
+ORD0555,2026-10-07,Salem,Sofa,Furniture,1,15670.63,15670.63,0,Cash
+ORD0556,2026-11-06,Chennai,Table,Furniture,6,7502.13,45012.78,0,Cash
+ORD0557,2026-09-20,Trichy,Sugar,Grocery,7,74.2,519.4,0,Net Banking
+ORD0558,2026-10-06,Trichy,Jacket,Clothing,9,2745.89,24713.01,0,Credit Card
+ORD0559,2026-11-11,Salem,Sofa,Furniture,10,39655.25,396552.5,0,Debit Card
+ORD0560,2026-09-18,Chennai,Jacket,Clothing,3,3392.71,10178.13,3,Debit Card
+ORD0561,2026-10-14,Salem,Mobile,Electronics,1,23618.63,23618.63,0,UPI
+ORD0562,2026-10-31,Salem,Chair,Furniture,4,1256.32,5025.28,0,Net Banking
+ORD0563,2026-09-05,Trichy,Sofa,Furniture,10,31348.17,313481.7,3,Debit Card
+ORD0564,2026-10-27,Chennai,Shirt,Clothing,10,792.12,7921.2,0,UPI
+ORD0565,2026-11-18,Coimbatore,Headphones,Electronics,1,1576.65,1576.65,0,Cash
+ORD0566,2026-10-06,Trichy,Wheat,Grocery,4,46.22,184.88,0,Cash
+ORD0567,2026-09-12,Salem,Sugar,Grocery,5,53.9,269.5,0,UPI
+ORD0568,2026-10-29,Trichy,Headphones,Electronics,9,1287.66,11588.94,2,Net Banking
+ORD0569,2026-10-08,Madurai,Mouse,Electronics,9,1443.72,12993.48,0,Net Banking
+ORD0570,2026-10-03,Trichy,Bed,Furniture,6,24939.28,149635.68,0,Debit Card
+ORD0571,2026-11-27,Trichy,Keyboard,Electronics,2,790.67,1581.34,0,UPI
+ORD0572,2026-11-26,Coimbatore,Wheat,Grocery,9,68.22,613.98,0,Credit Card
+ORD0573,2026-10-02,Madurai,Keyboard,Electronics,6,2184.24,13105.44,2,Debit Card
+ORD0574,2026-10-11,Madurai,Shirt,Clothing,4,774.18,3096.72,0,UPI
+ORD0575,2026-10-01,Coimbatore,Oil,Grocery,4,134.38,537.52,0,Credit Card
+ORD0576,2026-09-20,Chennai,Laptop,Electronics,8,62032.48,496259.84,0,Net Banking
+ORD0577,2026-09-06,Trichy,Sugar,Grocery,10,59.69,596.9,0,Debit Card
+ORD0578,2026-09-24,Salem,Wheat,Grocery,10,38.88,388.8,9,Debit Card
+ORD0579,2026-11-01,Salem,Mouse,Electronics,3,651.48,1954.44,0,Cash
+ORD0580,2026-11-29,Salem,Sofa,Furniture,1,30676.32,30676.32,0,Debit Card
+ORD0581,2026-11-14,Chennai,Sugar,Grocery,5,64.51,322.55,0,Credit Card
+ORD0582,2026-10-01,Madurai,Sofa,Furniture,8,20977.72,167821.76,0,Debit Card
+ORD0583,2026-11-29,Madurai,Wheat,Grocery,3,41.19,123.57,0,Net Banking
+ORD0584,2026-11-27,Coimbatore,Headphones,Electronics,9,4118.39,37065.51,0,Debit Card
+ORD0585,2026-09-26,Coimbatore,Jacket,Clothing,3,3455.87,10367.61,0,UPI
+ORD0586,2026-11-20,Salem,Wheat,Grocery,9,42.0,378.0,0,Cash
+ORD0587,2026-10-21,Chennai,T-Shirt,Clothing,5,493.92,2469.6,0,Cash
+ORD0588,2026-10-28,Madurai,Sugar,Grocery,9,54.41,489.69,0,Credit Card
+ORD0589,2026-10-15,Chennai,Chair,Furniture,10,2404.36,24043.6,0,Net Banking
+ORD0590,2026-11-23,Salem,Shirt,Clothing,9,1032.66,9293.94,0,Debit Card
+ORD0591,2026-09-11,Trichy,Wheat,Grocery,3,55.27,165.81,0,Credit Card
+ORD0592,2026-10-24,Salem,Chair,Furniture,6,1316.45,7898.7,0,Credit Card
+ORD0593,2026-11-23,Madurai,Wheat,Grocery,8,40.85,326.8,0,Credit Card
+ORD0594,2026-11-15,Salem,Bed,Furniture,1,11681.0,11681.0,1,Credit Card
+ORD0595,2026-11-29,Chennai,Jeans,Clothing,2,1474.98,2949.96,2,Net Banking
+ORD0596,2026-09-07,Chennai,Chair,Furniture,10,1415.71,14157.1,0,Debit Card
+ORD0597,2026-10-10,Coimbatore,Shirt,Clothing,3,1164.74,3494.22,1,Cash
+ORD0598,2026-09-05,Madurai,Wheat,Grocery,9,48.69,438.21,0,Net Banking
+ORD0599,2026-10-27,Coimbatore,Jacket,Clothing,10,2966.93,29669.3,0,Net Banking
+ORD0600,2026-10-10,Madurai,Table,Furniture,8,8437.66,67501.28,0,Debit Card
+ORD0601,2026-10-04,Coimbatore,Rice,Grocery,3,40.01,120.03,0,Debit Card
+ORD0602,2026-11-08,Chennai,Bed,Furniture,7,14591.43,102140.01,0,Net Banking
+ORD0603,2026-09-30,Chennai,Oil,Grocery,9,161.76,1455.84,0,UPI
+ORD0604,2026-09-21,Trichy,Table,Furniture,7,4103.84,28726.88,0,Net Banking
+ORD0605,2026-11-18,Madurai,Sugar,Grocery,2,56.52,113.04,0,Credit Card
+ORD0606,2026-09-15,Trichy,Sofa,Furniture,8,31014.18,248113.44,0,Cash
+ORD0607,2026-09-20,Chennai,Mobile,Electronics,5,44031.64,220158.2,0,Debit Card
+ORD0608,2026-09-02,Coimbatore,Mobile,Electronics,4,10515.37,42061.48,0,Credit Card
+ORD0609,2026-11-03,Madurai,Chair,Furniture,3,2320.99,6962.97,2,Cash
+ORD0610,2026-11-09,Trichy,Jeans,Clothing,5,2322.69,11613.45,0,Cash
+ORD0611,2026-09-16,Coimbatore,Bed,Furniture,1,13437.57,13437.57,0,Cash
+ORD0612,2026-11-06,Coimbatore,Bed,Furniture,5,22991.73,114958.65,0,UPI
+ORD0613,2026-11-20,Chennai,Headphones,Electronics,5,2665.53,13327.65,0,Cash
+ORD0614,2026-11-25,Coimbatore,Mobile,Electronics,6,32151.81,192910.86,3,Net Banking
+ORD0615,2026-09-16,Trichy,T-Shirt,Clothing,10,1171.95,11719.5,0,Debit Card
+ORD0616,2026-11-28,Salem,Shirt,Clothing,4,1656.2,6624.8,0,Cash
+ORD0617,2026-11-27,Salem,Rice,Grocery,3,43.59,130.77,0,Cash
+ORD0618,2026-09-17,Trichy,Shirt,Clothing,6,1972.51,11835.06,0,Debit Card
+ORD0619,2026-09-25,Chennai,Sofa,Furniture,5,31731.97,158659.85,0,Debit Card
+ORD0620,2026-11-30,Trichy,Wheat,Grocery,3,37.59,112.77,0,Credit Card
+ORD0621,2026-10-30,Madurai,T-Shirt,Clothing,8,778.02,6224.16,0,Credit Card
+ORD0622,2026-11-09,Madurai,Chair,Furniture,9,4103.67,36933.03,0,UPI
+ORD0623,2026-09-03,Salem,Oil,Grocery,2,148.1,296.2,0,Net Banking
+ORD0624,2026-10-20,Coimbatore,Table,Furniture,6,6904.31,41425.86,0,Credit Card
+ORD0625,2026-09-15,Chennai,Laptop,Electronics,3,68407.73,205223.19,0,Cash
+ORD0626,2026-09-26,Chennai,Table,Furniture,10,2790.03,27900.3,0,Debit Card
+ORD0627,2026-11-24,Trichy,Rice,Grocery,10,61.98,619.8,0,Cash
+ORD0628,2026-09-27,Trichy,Keyboard,Electronics,1,2502.55,2502.55,0,Debit Card
+ORD0629,2026-10-18,Chennai,Rice,Grocery,5,84.06,420.3,2,Net Banking
+ORD0630,2026-09-13,Chennai,Jacket,Clothing,9,1730.49,15574.41,0,Net Banking
+ORD0631,2026-11-20,Coimbatore,Chair,Furniture,10,4065.13,40651.3,0,Debit Card
+ORD0632,2026-11-29,Trichy,Mobile,Electronics,9,37736.16,339625.44,0,Credit Card
+ORD0633,2026-11-24,Coimbatore,Sofa,Furniture,9,37074.55,333670.95,0,Credit Card
+ORD0634,2026-10-18,Trichy,Sofa,Furniture,10,28252.4,282524.0,0,Debit Card
+ORD0635,2026-11-10,Madurai,Wheat,Grocery,7,47.9,335.3,1,Credit Card
+ORD0636,2026-11-16,Chennai,Shirt,Clothing,4,509.85,2039.4,0,Credit Card
+ORD0637,2026-09-03,Madurai,T-Shirt,Clothing,6,333.96,2003.76,0,Credit Card
+ORD0638,2026-10-17,Salem,Jeans,Clothing,5,1235.61,6178.05,4,Net Banking
+ORD0639,2026-09-28,Chennai,Wheat,Grocery,10,36.92,369.2,0,Cash
+ORD0640,2026-11-16,Madurai,Mouse,Electronics,1,696.01,696.01,0,Credit Card
+ORD0641,2026-10-15,Trichy,Chair,Furniture,4,4479.15,17916.6,0,Net Banking
+ORD0642,2026-09-02,Trichy,Headphones,Electronics,6,2859.73,17158.38,0,UPI
+ORD0643,2026-10-12,Salem,Jeans,Clothing,7,885.88,6201.16,0,Net Banking
+ORD0644,2026-11-13,Salem,Mobile,Electronics,7,25117.75,175824.25,3,Cash
+ORD0645,2026-10-31,Salem,Mouse,Electronics,2,718.95,1437.9,0,Debit Card
+ORD0646,2026-11-29,Coimbatore,Jacket,Clothing,8,2766.03,22128.24,0,Net Banking
+ORD0647,2026-09-26,Salem,Jeans,Clothing,7,921.79,6452.53,0,Net Banking
+ORD0648,2026-09-12,Chennai,Bed,Furniture,4,16035.89,64143.56,0,Net Banking
+ORD0649,2026-11-23,Chennai,Oil,Grocery,10,248.15,2481.5,0,Debit Card
+ORD0650,2026-11-19,Coimbatore,Chair,Furniture,4,4696.85,18787.4,0,Credit Card
+ORD0651,2026-09-20,Chennai,Laptop,Electronics,10,44721.93,447219.3,0,Credit Card
+ORD0652,2026-09-02,Madurai,Headphones,Electronics,1,2525.28,2525.28,0,Net Banking
+ORD0653,2026-09-28,Coimbatore,Wheat,Grocery,3,54.92,164.76,0,Cash
+ORD0654,2026-10-19,Salem,Headphones,Electronics,5,1266.44,6332.2,0,Net Banking
+ORD0655,2026-10-05,Chennai,Chair,Furniture,5,1266.39,6331.95,0,Credit Card
+ORD0656,2026-09-14,Chennai,Wheat,Grocery,7,39.25,274.75,0,Cash
+ORD0657,2026-10-11,Trichy,Mobile,Electronics,8,16960.63,135685.04,0,Cash
+ORD0658,2026-09-06,Coimbatore,Sugar,Grocery,3,59.6,178.8,3,Credit Card
+ORD0659,2026-10-16,Madurai,Shirt,Clothing,5,1717.84,8589.2,0,Cash
+ORD0660,2026-11-11,Madurai,Jeans,Clothing,7,1381.04,9667.28,0,Cash
+ORD0661,2026-10-19,Salem,Jacket,Clothing,3,1873.01,5619.03,0,Credit Card
+ORD0662,2026-11-17,Madurai,Table,Furniture,3,3654.06,10962.18,0,UPI
+ORD0663,2026-09-18,Madurai,Jacket,Clothing,3,3987.92,11963.76,0,Net Banking
+ORD0664,2026-09-21,Madurai,Mouse,Electronics,2,892.85,1785.7,0,UPI
+ORD0665,2026-09-04,Madurai,Bed,Furniture,5,14673.66,73368.3,0,UPI
+ORD0666,2026-09-14,Coimbatore,T-Shirt,Clothing,10,986.2,9862.0,0,Net Banking
+ORD0667,2026-11-12,Salem,Jeans,Clothing,1,1192.55,1192.55,0,Debit Card
+ORD0668,2026-09-18,Salem,Sofa,Furniture,7,15519.29,108635.03,0,UPI
+ORD0669,2026-09-21,Coimbatore,T-Shirt,Clothing,1,667.73,667.73,0,Debit Card
+ORD0670,2026-09-29,Coimbatore,T-Shirt,Clothing,8,459.37,3674.96,0,Debit Card
+ORD0671,2026-11-28,Madurai,Table,Furniture,1,5420.45,5420.45,0,Debit Card
+ORD0672,2026-10-11,Trichy,Mouse,Electronics,8,342.11,2736.88,0,Cash
+ORD0673,2026-10-02,Salem,Chair,Furniture,9,3230.8,29077.2,0,Cash
+ORD0674,2026-09-25,Madurai,Bed,Furniture,5,27456.75,137283.75,0,Debit Card
+ORD0675,2026-10-08,Salem,Mouse,Electronics,8,1374.78,10998.24,0,Debit Card
+ORD0676,2026-09-12,Salem,Mobile,Electronics,9,37255.59,335300.31,7,Credit Card
+ORD0677,2026-10-28,Chennai,Jacket,Clothing,4,2852.88,11411.52,0,Cash
+ORD0678,2026-10-03,Madurai,T-Shirt,Clothing,8,382.07,3056.56,0,Cash
+ORD0679,2026-11-07,Trichy,Jacket,Clothing,1,2740.97,2740.97,0,Credit Card
+ORD0680,2026-11-12,Coimbatore,Jeans,Clothing,1,1104.07,1104.07,0,Credit Card
+ORD0681,2026-10-28,Madurai,T-Shirt,Clothing,4,1108.69,4434.76,3,Cash
+ORD0682,2026-10-29,Trichy,Chair,Furniture,8,3431.94,27455.52,0,Net Banking
+ORD0683,2026-11-24,Trichy,Bed,Furniture,10,17721.26,177212.6,0,UPI
+ORD0684,2026-11-10,Madurai,T-Shirt,Clothing,1,466.36,466.36,0,Cash
+ORD0685,2026-09-19,Chennai,Sugar,Grocery,1,76.82,76.82,1,UPI
+ORD0686,2026-11-26,Madurai,Jacket,Clothing,6,3298.14,19788.84,0,Cash
+ORD0687,2026-10-09,Madurai,Wheat,Grocery,7,62.81,439.67,0,Cash
+ORD0688,2026-10-08,Trichy,T-Shirt,Clothing,5,925.16,4625.8,0,Debit Card
+ORD0689,2026-11-07,Coimbatore,T-Shirt,Clothing,9,398.37,3585.33,0,Debit Card
+ORD0690,2026-11-28,Salem,Wheat,Grocery,6,54.35,326.1,0,Net Banking
+ORD0691,2026-11-19,Madurai,Jacket,Clothing,8,2655.18,21241.44,0,UPI
+ORD0692,2026-11-18,Coimbatore,Oil,Grocery,1,100.24,100.24,0,Cash
+ORD0693,2026-09-27,Salem,Bed,Furniture,6,9000.83,54004.98,0,UPI
+ORD0694,2026-09-02,Coimbatore,Sugar,Grocery,5,71.61,358.05,0,Net Banking
+ORD0695,2026-10-12,Chennai,Headphones,Electronics,10,2036.13,20361.3,0,Cash
+ORD0696,2026-09-23,Coimbatore,Sugar,Grocery,8,76.89,615.12,0,Cash
+ORD0697,2026-11-22,Coimbatore,Table,Furniture,9,7017.6,63158.4,0,Debit Card
+ORD0698,2026-10-23,Chennai,Sugar,Grocery,1,62.21,62.21,0,Credit Card
+ORD0699,2026-10-16,Chennai,Shirt,Clothing,6,1761.11,10566.66,0,Net Banking
+ORD0700,2026-09-22,Salem,Table,Furniture,5,6761.53,33807.65,0,Credit Card
+ORD0701,2026-11-30,Chennai,Wheat,Grocery,4,33.47,133.88,0,Credit Card
+ORD0702,2026-09-28,Salem,Oil,Grocery,1,116.83,116.83,0,Cash
+ORD0703,2026-10-27,Salem,Keyboard,Electronics,3,2762.39,8287.17,0,Debit Card
+ORD0704,2026-11-07,Madurai,Oil,Grocery,2,215.42,430.84,0,Net Banking
+ORD0705,2026-11-26,Coimbatore,T-Shirt,Clothing,9,713.43,6420.87,5,Cash
+ORD0706,2026-11-27,Salem,Headphones,Electronics,1,2600.94,2600.94,1,Cash
+ORD0707,2026-11-13,Madurai,Shirt,Clothing,5,800.83,4004.15,0,Credit Card
+ORD0708,2026-10-27,Chennai,Oil,Grocery,2,123.62,247.24,1,UPI
+ORD0709,2026-11-09,Madurai,Sugar,Grocery,5,45.66,228.3,0,UPI
+ORD0710,2026-09-10,Madurai,Wheat,Grocery,1,32.03,32.03,0,Cash
+ORD0711,2026-09-14,Trichy,Laptop,Electronics,3,52058.63,156175.89,0,Net Banking
+ORD0712,2026-11-20,Trichy,Sugar,Grocery,4,53.29,213.16,0,Net Banking
+ORD0713,2026-09-11,Trichy,T-Shirt,Clothing,8,1031.57,8252.56,5,Debit Card
+ORD0714,2026-10-31,Coimbatore,Jeans,Clothing,10,2263.86,22638.6,0,Credit Card
+ORD0715,2026-10-21,Coimbatore,Sugar,Grocery,1,58.13,58.13,1,Credit Card
+ORD0716,2026-11-01,Trichy,Shirt,Clothing,10,1651.91,16519.1,0,Net Banking
+ORD0717,2026-09-14,Trichy,Headphones,Electronics,2,3002.67,6005.34,0,Net Banking
+ORD0718,2026-10-30,Trichy,Table,Furniture,9,6967.0,62703.0,0,Debit Card
+ORD0719,2026-10-20,Chennai,Oil,Grocery,10,222.09,2220.9,0,Debit Card
+ORD0720,2026-11-12,Madurai,Jeans,Clothing,2,1926.44,3852.88,0,Net Banking
+ORD0721,2026-11-02,Chennai,Sofa,Furniture,8,26652.63,213221.04,0,Debit Card
+ORD0722,2026-09-09,Salem,Mouse,Electronics,7,1202.75,8419.25,0,Cash
+ORD0723,2026-09-12,Coimbatore,T-Shirt,Clothing,3,981.37,2944.11,0,Credit Card
+ORD0724,2026-10-20,Salem,Table,Furniture,6,3645.29,21871.74,0,Credit Card
+ORD0725,2026-10-26,Madurai,Mouse,Electronics,9,210.56,1895.04,0,UPI
+ORD0726,2026-10-08,Chennai,Rice,Grocery,9,40.05,360.45,0,Credit Card
+ORD0727,2026-09-15,Madurai,Mobile,Electronics,10,25110.04,251100.4,0,Credit Card
+ORD0728,2026-10-19,Trichy,Bed,Furniture,3,19992.61,59977.83,0,UPI
+ORD0729,2026-11-11,Trichy,Wheat,Grocery,3,36.17,108.51,1,Cash
+ORD0730,2026-09-19,Trichy,Table,Furniture,7,2677.31,18741.17,0,Net Banking
+ORD0731,2026-10-25,Salem,Jacket,Clothing,9,2626.36,23637.24,0,Debit Card
+ORD0732,2026-10-16,Coimbatore,Jacket,Clothing,10,2892.81,28928.1,0,UPI
+ORD0733,2026-11-04,Madurai,Sofa,Furniture,1,11003.86,11003.86,0,Credit Card
+ORD0734,2026-09-15,Salem,Chair,Furniture,9,1568.35,14115.15,0,Credit Card
+ORD0735,2026-10-30,Salem,Mouse,Electronics,2,1356.89,2713.78,0,Cash
+ORD0736,2026-11-27,Salem,Rice,Grocery,9,94.22,847.98,0,Debit Card
+ORD0737,2026-10-29,Salem,Sofa,Furniture,5,22630.48,113152.4,0,Cash
+ORD0738,2026-11-28,Salem,Sugar,Grocery,8,42.46,339.68,0,Net Banking
+ORD0739,2026-09-07,Madurai,Headphones,Electronics,3,2681.42,8044.26,0,Credit Card
+ORD0740,2026-10-03,Coimbatore,Sugar,Grocery,1,74.31,74.31,0,Net Banking
+ORD0741,2026-09-23,Salem,Jacket,Clothing,3,2235.35,6706.05,0,UPI
+ORD0742,2026-11-02,Coimbatore,Headphones,Electronics,3,4928.32,14784.96,0,UPI
+ORD0743,2026-11-03,Trichy,Table,Furniture,3,7285.34,21856.02,0,Credit Card
+ORD0744,2026-09-07,Madurai,Laptop,Electronics,7,41704.02,291928.14,0,Debit Card
+ORD0745,2026-11-08,Coimbatore,Bed,Furniture,3,18440.97,55322.91,0,Debit Card
+ORD0746,2026-09-02,Madurai,Bed,Furniture,9,22926.85,206341.65,0,Cash
+ORD0747,2026-09-13,Salem,Wheat,Grocery,5,54.42,272.1,0,Credit Card
+ORD0748,2026-09-13,Madurai,Bed,Furniture,4,25009.32,100037.28,0,Net Banking
+ORD0749,2026-09-25,Salem,Oil,Grocery,1,146.99,146.99,0,Cash
+ORD0750,2026-09-02,Trichy,Mouse,Electronics,8,335.08,2680.64,0,Credit Card
+ORD0751,2026-10-03,Coimbatore,Laptop,Electronics,1,59775.89,59775.89,0,UPI
+ORD0752,2026-11-16,Chennai,Laptop,Electronics,3,69257.63,207772.89,0,Net Banking
+ORD0753,2026-09-24,Chennai,Shirt,Clothing,2,941.85,1883.7,0,Credit Card
+ORD0754,2026-10-25,Madurai,Oil,Grocery,5,217.11,1085.55,0,Debit Card
+ORD0755,2026-10-20,Madurai,Headphones,Electronics,5,4800.23,24001.15,0,Cash
+ORD0756,2026-11-02,Coimbatore,Table,Furniture,2,7163.87,14327.74,2,UPI
+ORD0757,2026-11-18,Chennai,Sofa,Furniture,2,13098.61,26197.22,2,Debit Card
+ORD0758,2026-09-03,Trichy,T-Shirt,Clothing,7,1139.6,7977.2,0,Credit Card
+ORD0759,2026-10-21,Salem,Mouse,Electronics,8,1119.89,8959.12,0,Debit Card
+ORD0760,2026-09-09,Salem,T-Shirt,Clothing,8,645.98,5167.84,6,Credit Card
+ORD0761,2026-11-27,Madurai,Chair,Furniture,2,3529.09,7058.18,0,Credit Card
+ORD0762,2026-09-11,Trichy,Oil,Grocery,1,126.49,126.49,0,UPI
+ORD0763,2026-10-09,Trichy,Headphones,Electronics,8,2689.27,21514.16,0,UPI
+ORD0764,2026-09-05,Coimbatore,Mouse,Electronics,7,510.03,3570.21,5,Credit Card
+ORD0765,2026-11-03,Salem,Chair,Furniture,1,1148.17,1148.17,0,Cash
+ORD0766,2026-10-22,Chennai,Jacket,Clothing,9,3832.25,34490.25,4,Cash
+ORD0767,2026-09-05,Coimbatore,Chair,Furniture,10,2884.88,28848.8,3,Cash
+ORD0768,2026-09-23,Chennai,Rice,Grocery,3,67.37,202.11,0,Cash
+ORD0769,2026-09-14,Chennai,Table,Furniture,4,2504.88,10019.52,0,Debit Card
+ORD0770,2026-10-12,Chennai,Shirt,Clothing,4,1754.64,7018.56,0,Net Banking
+ORD0771,2026-09-23,Madurai,Laptop,Electronics,7,45955.73,321690.11,0,Credit Card
+ORD0772,2026-11-10,Coimbatore,Table,Furniture,1,9405.4,9405.4,1,UPI
+ORD0773,2026-09-03,Trichy,Laptop,Electronics,2,35288.96,70577.92,0,Net Banking
+ORD0774,2026-10-07,Trichy,Table,Furniture,5,3649.28,18246.4,0,Debit Card
+ORD0775,2026-10-01,Coimbatore,Mouse,Electronics,8,434.0,3472.0,0,Cash
+ORD0776,2026-11-20,Madurai,Wheat,Grocery,4,30.18,120.72,0,Net Banking
+ORD0777,2026-09-13,Salem,Oil,Grocery,4,169.63,678.52,0,UPI
+ORD0778,2026-09-15,Coimbatore,Bed,Furniture,1,11879.12,11879.12,1,Credit Card
+ORD0779,2026-09-27,Trichy,Sugar,Grocery,8,64.67,517.36,1,Net Banking
+ORD0780,2026-09-23,Coimbatore,Keyboard,Electronics,2,1787.26,3574.52,0,Debit Card
+ORD0781,2026-11-15,Salem,Wheat,Grocery,6,37.95,227.7,0,Cash
+ORD0782,2026-10-12,Coimbatore,Mobile,Electronics,4,35821.18,143284.72,0,UPI
+ORD0783,2026-09-10,Trichy,Chair,Furniture,3,4561.96,13685.88,0,Net Banking
+ORD0784,2026-10-29,Coimbatore,Sofa,Furniture,4,14092.14,56368.56,0,Credit Card
+ORD0785,2026-09-26,Madurai,T-Shirt,Clothing,1,922.99,922.99,0,Cash
+ORD0786,2026-10-30,Trichy,Table,Furniture,4,8082.72,32330.88,0,Net Banking
+ORD0787,2026-09-21,Salem,Jeans,Clothing,9,947.01,8523.09,0,UPI
+ORD0788,2026-11-15,Trichy,Sofa,Furniture,7,10435.12,73045.84,0,UPI
+ORD0789,2026-10-02,Madurai,Table,Furniture,10,9134.58,91345.8,0,Net Banking
+ORD0790,2026-09-01,Trichy,Laptop,Electronics,9,74650.94,671858.46,9,Debit Card
+ORD0791,2026-11-01,Chennai,Bed,Furniture,9,13291.25,119621.25,0,Debit Card
+ORD0792,2026-09-28,Coimbatore,Sugar,Grocery,2,49.56,99.12,2,UPI
+ORD0793,2026-11-30,Trichy,Keyboard,Electronics,3,1659.4,4978.2,0,Debit Card
+ORD0794,2026-09-24,Madurai,Chair,Furniture,2,4441.53,8883.06,0,Credit Card
+ORD0795,2026-11-07,Chennai,Wheat,Grocery,10,60.12,601.2,0,UPI
+ORD0796,2026-11-27,Chennai,Rice,Grocery,6,70.88,425.28,0,Cash
+ORD0797,2026-10-20,Madurai,Chair,Furniture,3,2462.28,7386.84,0,Cash
+ORD0798,2026-11-11,Coimbatore,Shirt,Clothing,2,857.95,1715.9,0,Net Banking
+ORD0799,2026-11-29,Coimbatore,Shirt,Clothing,5,1029.07,5145.35,0,Debit Card
+ORD0800,2026-10-06,Chennai,Headphones,Electronics,8,2053.52,16428.16,0,Cash
+ORD0801,2026-10-31,Salem,Wheat,Grocery,2,54.84,109.68,0,Debit Card
+ORD0802,2026-09-12,Chennai,Table,Furniture,2,4306.98,8613.96,2,Cash
+ORD0803,2026-11-29,Coimbatore,Table,Furniture,9,8999.95,80999.55,0,Cash
+ORD0804,2026-10-08,Trichy,Jacket,Clothing,8,2170.76,17366.08,0,Cash
+ORD0805,2026-10-08,Coimbatore,Laptop,Electronics,4,69871.75,279487.0,0,Net Banking
+ORD0806,2026-11-22,Madurai,Sofa,Furniture,6,29672.82,178036.92,0,Net Banking
+ORD0807,2026-11-10,Trichy,Sofa,Furniture,5,27017.55,135087.75,0,Credit Card
+ORD0808,2026-09-30,Trichy,Sugar,Grocery,1,70.79,70.79,1,Debit Card
+ORD0809,2026-09-22,Salem,Shirt,Clothing,3,773.42,2320.26,0,UPI
+ORD0810,2026-09-21,Coimbatore,Laptop,Electronics,10,74750.92,747509.2,5,Credit Card
+ORD0811,2026-09-24,Coimbatore,Headphones,Electronics,3,4901.1,14703.3,0,Net Banking
+ORD0812,2026-09-21,Salem,Rice,Grocery,7,95.23,666.61,0,UPI
+ORD0813,2026-10-29,Madurai,T-Shirt,Clothing,9,1173.14,10558.26,0,Credit Card
+ORD0814,2026-11-22,Madurai,Sofa,Furniture,10,39088.17,390881.7,0,Net Banking
+ORD0815,2026-10-27,Madurai,Keyboard,Electronics,3,2750.44,8251.32,0,Cash
+ORD0816,2026-10-10,Chennai,Table,Furniture,2,5567.78,11135.56,0,Net Banking
+ORD0817,2026-11-22,Coimbatore,Shirt,Clothing,2,793.57,1587.14,0,Debit Card
+ORD0818,2026-11-26,Chennai,Table,Furniture,10,5923.72,59237.2,0,Cash
+ORD0819,2026-11-25,Madurai,Table,Furniture,7,7727.71,54093.97,0,Credit Card
+ORD0820,2026-09-02,Madurai,Sugar,Grocery,8,52.32,418.56,0,Cash
+ORD0821,2026-09-28,Trichy,Bed,Furniture,7,14349.95,100449.65,0,Debit Card
+ORD0822,2026-09-18,Salem,Mobile,Electronics,8,17272.43,138179.44,0,Net Banking
+ORD0823,2026-10-13,Chennai,Chair,Furniture,5,1026.48,5132.4,0,Net Banking
+ORD0824,2026-10-30,Salem,Jeans,Clothing,7,1116.21,7813.47,0,Debit Card
+ORD0825,2026-09-06,Madurai,Wheat,Grocery,8,52.37,418.96,0,Cash
+ORD0826,2026-09-20,Madurai,Wheat,Grocery,5,34.97,174.85,0,Debit Card
+ORD0827,2026-11-28,Coimbatore,Laptop,Electronics,8,65588.73,524709.84,0,Cash
+ORD0828,2026-11-16,Madurai,Bed,Furniture,8,27103.61,216828.88,0,Cash
+ORD0829,2026-10-18,Salem,Headphones,Electronics,1,1232.81,1232.81,1,UPI
+ORD0830,2026-10-16,Coimbatore,Headphones,Electronics,6,2125.24,12751.44,3,Net Banking
+ORD0831,2026-11-21,Chennai,Jeans,Clothing,10,2099.97,20999.7,0,Net Banking
+ORD0832,2026-10-12,Madurai,Sugar,Grocery,6,67.42,404.52,5,Credit Card
+ORD0833,2026-09-19,Chennai,Shirt,Clothing,8,1059.52,8476.16,0,UPI
+ORD0834,2026-09-14,Coimbatore,Jeans,Clothing,9,2213.68,19923.12,0,Net Banking
+ORD0835,2026-11-08,Salem,Keyboard,Electronics,2,1651.23,3302.46,1,Cash
+ORD0836,2026-11-01,Madurai,Sugar,Grocery,8,45.56,364.48,0,Net Banking
+ORD0837,2026-11-06,Madurai,Shirt,Clothing,2,543.14,1086.28,0,UPI
+ORD0838,2026-11-28,Coimbatore,Oil,Grocery,2,131.48,262.96,0,Cash
+ORD0839,2026-09-10,Chennai,Bed,Furniture,2,8935.37,17870.74,1,Debit Card
+ORD0840,2026-09-16,Madurai,Laptop,Electronics,1,47065.83,47065.83,0,Cash
+ORD0841,2026-11-17,Coimbatore,Jeans,Clothing,1,1940.02,1940.02,1,Net Banking
+ORD0842,2026-10-15,Madurai,Jeans,Clothing,2,1658.35,3316.7,1,Net Banking
+ORD0843,2026-09-28,Coimbatore,Oil,Grocery,9,235.25,2117.25,2,UPI
+ORD0844,2026-11-04,Trichy,Oil,Grocery,2,165.95,331.9,0,Credit Card
+ORD0845,2026-10-19,Trichy,Jeans,Clothing,6,1492.88,8957.28,1,Net Banking
+ORD0846,2026-09-18,Trichy,Sugar,Grocery,1,62.29,62.29,1,Cash
+ORD0847,2026-10-20,Madurai,Sofa,Furniture,8,30611.4,244891.2,0,Debit Card
+ORD0848,2026-10-08,Trichy,T-Shirt,Clothing,8,1105.28,8842.24,0,Credit Card
+ORD0849,2026-09-23,Chennai,Chair,Furniture,9,2585.48,23269.32,0,Cash
+ORD0850,2026-09-16,Coimbatore,Bed,Furniture,2,23290.82,46581.64,0,UPI
+ORD0851,2026-09-09,Madurai,Shirt,Clothing,7,800.4,5602.8,7,Debit Card
+ORD0852,2026-11-03,Madurai,Wheat,Grocery,10,44.24,442.4,0,Debit Card
+ORD0853,2026-11-05,Madurai,Jacket,Clothing,5,1502.5,7512.5,0,UPI
+ORD0854,2026-11-20,Coimbatore,Laptop,Electronics,2,64511.93,129023.86,0,Cash
+ORD0855,2026-09-23,Trichy,Oil,Grocery,10,145.41,1454.1,2,Net Banking
+ORD0856,2026-11-03,Trichy,Shirt,Clothing,8,1493.14,11945.12,0,Net Banking
+ORD0857,2026-10-14,Salem,Laptop,Electronics,2,74628.46,149256.92,0,Credit Card
+ORD0858,2026-10-19,Trichy,Chair,Furniture,9,1131.44,10182.96,0,Credit Card
+ORD0859,2026-11-30,Coimbatore,Bed,Furniture,7,10958.74,76711.18,0,Cash
+ORD0860,2026-11-12,Trichy,Bed,Furniture,3,20369.62,61108.86,0,Debit Card
+ORD0861,2026-10-04,Trichy,Sofa,Furniture,5,32994.12,164970.6,0,Cash
+ORD0862,2026-11-15,Chennai,Shirt,Clothing,10,1023.32,10233.2,6,Debit Card
+ORD0863,2026-09-13,Trichy,Sugar,Grocery,1,56.48,56.48,0,UPI
+ORD0864,2026-10-01,Madurai,Laptop,Electronics,2,69757.6,139515.2,0,Cash
+ORD0865,2026-11-08,Madurai,Keyboard,Electronics,7,2144.42,15010.94,0,Debit Card
+ORD0866,2026-10-05,Chennai,Chair,Furniture,7,4943.06,34601.42,0,Credit Card
+ORD0867,2026-11-13,Chennai,Chair,Furniture,4,3763.46,15053.84,0,Net Banking
+ORD0868,2026-11-25,Madurai,Shirt,Clothing,7,1045.0,7315.0,0,Cash
+ORD0869,2026-11-08,Coimbatore,Sugar,Grocery,10,41.9,419.0,0,UPI
+ORD0870,2026-11-19,Chennai,Mouse,Electronics,2,637.89,1275.78,0,Net Banking
+ORD0871,2026-10-31,Trichy,Shirt,Clothing,5,1693.48,8467.4,0,Credit Card
+ORD0872,2026-10-26,Salem,Oil,Grocery,5,162.15,810.75,0,Debit Card
+ORD0873,2026-11-25,Salem,T-Shirt,Clothing,9,865.06,7785.54,0,Net Banking
+ORD0874,2026-11-03,Coimbatore,Sofa,Furniture,9,38114.89,343034.01,0,Debit Card
+ORD0875,2026-11-12,Chennai,Shirt,Clothing,4,1193.73,4774.92,0,Credit Card
+ORD0876,2026-10-26,Trichy,Rice,Grocery,7,78.04,546.28,0,Credit Card
+ORD0877,2026-11-22,Coimbatore,Oil,Grocery,2,160.88,321.76,1,UPI
+ORD0878,2026-10-10,Trichy,Bed,Furniture,1,17284.42,17284.42,0,Credit Card
+ORD0879,2026-09-18,Chennai,Sugar,Grocery,3,66.35,199.05,0,Cash
+ORD0880,2026-11-02,Chennai,Laptop,Electronics,5,47556.19,237780.95,0,Debit Card
+ORD0881,2026-10-17,Chennai,Table,Furniture,10,3888.33,38883.3,0,Cash
+ORD0882,2026-11-06,Salem,Wheat,Grocery,4,65.38,261.52,0,Credit Card
+ORD0883,2026-10-13,Salem,Table,Furniture,4,9484.0,37936.0,2,UPI
+ORD0884,2026-10-06,Trichy,Sofa,Furniture,1,35887.0,35887.0,0,Credit Card
+ORD0885,2026-11-29,Chennai,Wheat,Grocery,4,48.99,195.96,0,UPI
+ORD0886,2026-10-17,Trichy,Sugar,Grocery,10,40.84,408.4,1,UPI
+ORD0887,2026-10-03,Salem,Sofa,Furniture,6,29168.47,175010.82,0,Cash
+ORD0888,2026-11-08,Coimbatore,Bed,Furniture,7,8173.05,57211.35,0,Credit Card
+ORD0889,2026-10-09,Chennai,Shirt,Clothing,3,815.58,2446.74,0,Credit Card
+ORD0890,2026-11-22,Trichy,Headphones,Electronics,8,4399.0,35192.0,0,Debit Card
+ORD0891,2026-10-13,Trichy,Mobile,Electronics,9,34446.88,310021.92,7,Net Banking
+ORD0892,2026-11-10,Madurai,Chair,Furniture,3,4047.9,12143.7,0,UPI
+ORD0893,2026-09-01,Trichy,Shirt,Clothing,2,970.58,1941.16,1,Net Banking
+ORD0894,2026-11-23,Coimbatore,Sofa,Furniture,3,23544.7,70634.1,0,Net Banking
+ORD0895,2026-10-12,Madurai,T-Shirt,Clothing,3,673.05,2019.15,0,Debit Card
+ORD0896,2026-11-13,Coimbatore,Laptop,Electronics,10,71924.49,719244.9,0,Cash
+ORD0897,2026-10-30,Coimbatore,Oil,Grocery,10,107.47,1074.7,0,Credit Card
+ORD0898,2026-09-20,Chennai,Oil,Grocery,2,242.09,484.18,2,Debit Card
+ORD0899,2026-11-26,Trichy,Mobile,Electronics,4,34974.73,139898.92,0,Credit Card
+ORD0900,2026-10-07,Trichy,Table,Furniture,4,5450.47,21801.88,0,Credit Card
+ORD0901,2026-11-26,Coimbatore,Table,Furniture,3,5268.19,15804.57,2,UPI
+ORD0902,2026-11-19,Trichy,Shirt,Clothing,8,1374.35,10994.8,8,UPI
+ORD0903,2026-10-12,Trichy,Jacket,Clothing,10,3183.67,31836.7,0,Cash
+ORD0904,2026-11-11,Chennai,Headphones,Electronics,8,4689.79,37518.32,0,Net Banking
+ORD0905,2026-11-25,Salem,Laptop,Electronics,10,45146.28,451462.8,0,Debit Card
+ORD0906,2026-11-25,Madurai,T-Shirt,Clothing,5,822.44,4112.2,0,Debit Card
+ORD0907,2026-10-14,Trichy,T-Shirt,Clothing,9,585.59,5270.31,0,Credit Card
+ORD0908,2026-09-15,Madurai,Mobile,Electronics,5,27472.37,137361.85,0,Debit Card
+ORD0909,2026-10-07,Madurai,Sugar,Grocery,3,57.43,172.29,0,Debit Card
+ORD0910,2026-09-20,Salem,Chair,Furniture,1,1755.68,1755.68,0,Cash
+ORD0911,2026-10-31,Madurai,Jacket,Clothing,8,2422.0,19376.0,6,Net Banking
+ORD0912,2026-11-02,Trichy,Chair,Furniture,3,4383.35,13150.05,1,UPI
+ORD0913,2026-10-07,Coimbatore,Shirt,Clothing,10,1344.87,13448.7,0,Cash
+ORD0914,2026-11-07,Salem,Jacket,Clothing,4,3777.16,15108.64,0,Cash
+ORD0915,2026-10-13,Chennai,Rice,Grocery,10,63.65,636.5,0,Cash
+ORD0916,2026-10-12,Coimbatore,Laptop,Electronics,8,53409.33,427274.64,0,Credit Card
+ORD0917,2026-11-16,Chennai,Rice,Grocery,8,79.37,634.96,0,Net Banking
+ORD0918,2026-09-17,Coimbatore,Headphones,Electronics,1,1954.27,1954.27,0,Net Banking
+ORD0919,2026-11-17,Trichy,Keyboard,Electronics,4,1137.91,4551.64,0,Debit Card
+ORD0920,2026-09-12,Chennai,Jeans,Clothing,7,1460.45,10223.15,0,UPI
+ORD0921,2026-09-16,Madurai,Bed,Furniture,5,24189.56,120947.8,0,Net Banking
+ORD0922,2026-09-17,Madurai,Headphones,Electronics,8,2806.94,22455.52,0,Debit Card
+ORD0923,2026-10-31,Madurai,Chair,Furniture,6,4025.96,24155.76,0,Debit Card
+ORD0924,2026-11-20,Trichy,Laptop,Electronics,8,55533.66,444269.28,0,UPI
+ORD0925,2026-11-03,Salem,Headphones,Electronics,2,2606.99,5213.98,0,Debit Card
+ORD0926,2026-10-09,Coimbatore,Shirt,Clothing,9,1762.31,15860.79,0,Net Banking
+ORD0927,2026-09-07,Salem,Laptop,Electronics,9,55536.58,499829.22,0,Cash
+ORD0928,2026-10-30,Salem,Sugar,Grocery,2,50.19,100.38,0,Cash
+ORD0929,2026-09-15,Trichy,Jeans,Clothing,1,2232.95,2232.95,1,Credit Card
+ORD0930,2026-11-15,Trichy,Sofa,Furniture,3,20240.03,60720.09,0,Cash
+ORD0931,2026-11-17,Madurai,Keyboard,Electronics,1,1835.94,1835.94,0,Cash
+ORD0932,2026-09-22,Trichy,Bed,Furniture,10,27113.17,271131.7,0,Credit Card
+ORD0933,2026-11-19,Salem,Wheat,Grocery,2,62.19,124.38,1,UPI
+ORD0934,2026-09-15,Chennai,T-Shirt,Clothing,3,488.31,1464.93,0,Debit Card
+ORD0935,2026-11-20,Salem,T-Shirt,Clothing,8,570.83,4566.64,7,Cash
+ORD0936,2026-09-15,Coimbatore,Jacket,Clothing,8,3898.83,31190.64,8,Net Banking
+ORD0937,2026-10-02,Coimbatore,Wheat,Grocery,1,32.04,32.04,1,Debit Card
+ORD0938,2026-11-03,Salem,Rice,Grocery,8,69.25,554.0,0,Net Banking
+ORD0939,2026-11-26,Trichy,T-Shirt,Clothing,7,775.48,5428.36,0,Net Banking
+ORD0940,2026-09-09,Madurai,Bed,Furniture,10,10572.7,105727.0,0,Credit Card
+ORD0941,2026-10-28,Trichy,Mobile,Electronics,4,20080.38,80321.52,0,Debit Card
+ORD0942,2026-09-30,Salem,Shirt,Clothing,8,1882.6,15060.8,5,Debit Card
+ORD0943,2026-10-24,Madurai,Table,Furniture,5,6974.74,34873.7,0,Cash
+ORD0944,2026-11-25,Trichy,Jeans,Clothing,10,1139.12,11391.2,0,Debit Card
+ORD0945,2026-11-03,Madurai,Jeans,Clothing,1,1746.61,1746.61,0,Credit Card
+ORD0946,2026-10-16,Coimbatore,T-Shirt,Clothing,6,1026.13,6156.78,0,Net Banking
+ORD0947,2026-09-30,Chennai,Jacket,Clothing,6,1921.9,11531.4,0,Cash
+ORD0948,2026-11-11,Madurai,T-Shirt,Clothing,8,935.76,7486.08,0,Cash
+ORD0949,2026-09-14,Salem,Mouse,Electronics,2,254.56,509.12,0,Cash
+ORD0950,2026-09-27,Madurai,Shirt,Clothing,9,1562.25,14060.25,0,Cash
+ORD0951,2026-09-20,Madurai,Oil,Grocery,4,118.45,473.8,0,Debit Card
+ORD0952,2026-09-01,Coimbatore,Sofa,Furniture,3,18602.75,55808.25,2,Debit Card
+ORD0953,2026-10-17,Coimbatore,Jacket,Clothing,3,3404.2,10212.6,0,Debit Card
+ORD0954,2026-10-23,Trichy,Rice,Grocery,1,66.55,66.55,0,Net Banking
+ORD0955,2026-09-09,Chennai,Sugar,Grocery,3,56.07,168.21,0,Debit Card
+ORD0956,2026-09-05,Coimbatore,Mouse,Electronics,7,1464.46,10251.22,0,Net Banking
+ORD0957,2026-10-09,Madurai,Rice,Grocery,9,89.62,806.58,0,UPI
+ORD0958,2026-11-29,Trichy,Table,Furniture,10,9100.64,91006.4,0,Debit Card
+ORD0959,2026-11-29,Madurai,Table,Furniture,2,9047.8,18095.6,2,Debit Card
+ORD0960,2026-09-17,Salem,Oil,Grocery,9,113.92,1025.28,0,Credit Card
+ORD0961,2026-11-21,Coimbatore,Laptop,Electronics,9,70612.77,635514.93,0,UPI
+ORD0962,2026-10-09,Trichy,Laptop,Electronics,5,68663.34,343316.7,0,Credit Card
+ORD0963,2026-09-16,Chennai,Keyboard,Electronics,1,1244.9,1244.9,0,UPI
+ORD0964,2026-11-14,Salem,Shirt,Clothing,10,948.8,9488.0,0,Debit Card
+ORD0965,2026-11-06,Coimbatore,Headphones,Electronics,4,2824.03,11296.12,0,Credit Card
+ORD0966,2026-10-29,Chennai,Jacket,Clothing,2,3519.63,7039.26,2,UPI
+ORD0967,2026-10-31,Coimbatore,Chair,Furniture,9,2477.18,22294.62,0,Net Banking
+ORD0968,2026-11-06,Trichy,Wheat,Grocery,8,55.46,443.68,0,Debit Card
+ORD0969,2026-10-24,Coimbatore,Jeans,Clothing,8,1624.1,12992.8,2,UPI
+ORD0970,2026-10-29,Trichy,Mobile,Electronics,6,43042.43,258254.58,0,Cash
+ORD0971,2026-11-17,Trichy,Laptop,Electronics,5,49783.44,248917.2,2,Cash
+ORD0972,2026-10-18,Madurai,Sugar,Grocery,1,51.76,51.76,0,UPI
+ORD0973,2026-11-15,Trichy,Headphones,Electronics,4,4500.76,18003.04,0,Debit Card
+ORD0974,2026-09-01,Chennai,Rice,Grocery,7,92.23,645.61,0,Credit Card
+ORD0975,2026-11-12,Trichy,Wheat,Grocery,10,49.01,490.1,3,Net Banking
+ORD0976,2026-11-21,Trichy,Bed,Furniture,6,11277.62,67665.72,5,Net Banking
+ORD0977,2026-10-23,Trichy,Jacket,Clothing,1,2149.19,2149.19,0,Debit Card
+ORD0978,2026-10-06,Chennai,T-Shirt,Clothing,5,814.8,4074.0,0,Cash
+ORD0979,2026-11-22,Salem,Mobile,Electronics,9,43430.89,390878.01,0,Cash
+ORD0980,2026-11-12,Salem,Jacket,Clothing,1,2607.39,2607.39,1,Cash
+ORD0981,2026-10-06,Coimbatore,Jacket,Clothing,9,1437.01,12933.09,0,Debit Card
+ORD0982,2026-11-15,Chennai,Chair,Furniture,3,2359.83,7079.49,0,Net Banking
+ORD0983,2026-10-11,Trichy,Rice,Grocery,2,46.88,93.76,0,Credit Card
+ORD0984,2026-09-19,Coimbatore,Rice,Grocery,7,49.25,344.75,0,Cash
+ORD0985,2026-11-18,Madurai,T-Shirt,Clothing,5,941.97,4709.85,0,Credit Card
+ORD0986,2026-09-19,Trichy,Sugar,Grocery,2,55.02,110.04,1,Net Banking
+ORD0987,2026-11-15,Coimbatore,Bed,Furniture,5,28885.86,144429.3,4,Net Banking
+ORD0988,2026-10-23,Chennai,Chair,Furniture,4,2629.98,10519.92,0,Cash
+ORD0989,2026-10-05,Salem,Mobile,Electronics,3,36704.24,110112.72,0,Debit Card
+ORD0990,2026-10-28,Chennai,Jeans,Clothing,3,1434.62,4303.86,0,Net Banking
+ORD0991,2026-10-25,Salem,Chair,Furniture,8,1004.0,8032.0,0,Net Banking
+ORD0992,2026-10-08,Coimbatore,Laptop,Electronics,8,72340.27,578722.16,0,Credit Card
+ORD0993,2026-11-27,Trichy,Oil,Grocery,9,187.77,1689.93,0,UPI
+ORD0994,2026-11-08,Salem,Headphones,Electronics,2,903.72,1807.44,0,Net Banking
+ORD0995,2026-10-06,Trichy,Shirt,Clothing,6,1825.9,10955.4,0,Debit Card
+ORD0996,2026-10-05,Coimbatore,Sugar,Grocery,10,48.42,484.2,0,UPI
+ORD0997,2026-11-22,Chennai,Chair,Furniture,3,4605.78,13817.34,0,Debit Card
+ORD0998,2026-10-21,Salem,Laptop,Electronics,8,56545.97,452367.76,0,Credit Card
+ORD0999,2026-10-19,Salem,Wheat,Grocery,1,37.09,37.09,1,UPI
+ORD1000,2026-10-27,Chennai,T-Shirt,Clothing,6,982.58,5895.48,0,Net Banking

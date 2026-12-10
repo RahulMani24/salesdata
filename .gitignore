@@ -1,0 +1,15 @@
+config.json
+mail.json
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+log/
+execution_logs.json
+execution_history.json
+module_metrics_*.json
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.log
