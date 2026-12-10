@@ -8,9 +8,7 @@ This version loads raw records from MySQL once using `pd.read_sql("SELECT * FROM
 py -m pip install -r requirements.txt
 ```
 
-## 2. Configure MySQL
-
-Create `SalesDB` and a table named `sales_data` with these columns: `Order_ID`, `Order_Date`, `Branch`, `Product`, `Category`, `Quantity`, `Unit_Price`, `Revenue`, `Return_Quantity`, `Payment_Method`.
+## 2. config json
 
 Copy `config.example.json` to `config.json`, then enter your MySQL password. Keep `config.json` private; it is ignored by Git.
 
