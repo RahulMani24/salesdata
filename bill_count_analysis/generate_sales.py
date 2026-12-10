@@ -1,4 +1,4 @@
-
+﻿
 import csv
 import random
 from datetime import date, timedelta
@@ -135,3 +135,4 @@ print("CSV file generated successfully!")
 print("Filename:", filename)
 print("Total Records:", len(records))
 print("Date Range:", start_date, "to", end_date)
+

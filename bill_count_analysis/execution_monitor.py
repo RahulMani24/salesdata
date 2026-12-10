@@ -1,4 +1,4 @@
-import json
+﻿import json
 import smtplib
 import traceback
 from contextlib import contextmanager
@@ -126,3 +126,4 @@ def track_run(file_name, send_email=True):
     else:
         if send_email:
             record_execution(Path(file_name).name, start, tracker["rows"], "SUCCESS")
+

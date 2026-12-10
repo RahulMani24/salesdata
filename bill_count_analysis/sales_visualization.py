@@ -1,10 +1,10 @@
-from pathlib import Path
+﻿from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 from utils import load_sales_data
-from execution_monitor import track_run
+from bill_count_analysis.execution_monitor import track_run
 
 BASE = Path(__file__).resolve().parent
 OUT = BASE / "visualizations"
@@ -18,10 +18,10 @@ with track_run(__file__) as run:
         fig.tight_layout(); fig.savefig(OUT / name, dpi=180, bbox_inches="tight"); plt.close(fig)
 
     daily = df.groupby("Order_Date", as_index=False)["Revenue"].sum()
-    fig, ax = plt.subplots(figsize=(12, 5)); ax.plot(daily["Order_Date"], daily["Revenue"], marker="o"); ax.set_title("Date-wise Revenue"); ax.set_xlabel("Date"); ax.set_ylabel("Revenue (₹)"); ax.tick_params(axis="x", rotation=45); save(fig, "datewise_revenue.png")
+    fig, ax = plt.subplots(figsize=(12, 5)); ax.plot(daily["Order_Date"], daily["Revenue"], marker="o"); ax.set_title("Date-wise Revenue"); ax.set_xlabel("Date"); ax.set_ylabel("Revenue (â‚¹)"); ax.tick_params(axis="x", rotation=45); save(fig, "datewise_revenue.png")
 
     branch = df.groupby("Branch", as_index=False)["Revenue"].sum().sort_values("Revenue", ascending=False)
-    fig, ax = plt.subplots(figsize=(9, 5)); ax.bar(branch["Branch"], branch["Revenue"]); ax.set_title("Branch-wise Revenue"); ax.set_ylabel("Revenue (₹)"); save(fig, "branchwise_revenue.png")
+    fig, ax = plt.subplots(figsize=(9, 5)); ax.bar(branch["Branch"], branch["Revenue"]); ax.set_title("Branch-wise Revenue"); ax.set_ylabel("Revenue (â‚¹)"); save(fig, "branchwise_revenue.png")
 
     returns = df[df["Return_Quantity"] > 0].groupby(["Order_Date", "Branch"], as_index=False)["Return_Value"].sum()
     if not returns.empty:
@@ -44,3 +44,4 @@ with track_run(__file__) as run:
     fig, ax = plt.subplots(figsize=(7, 6)); ax.pie(status.values, labels=status.index, autopct="%1.1f%%", startangle=90); ax.set_title("Status-wise Bill Count"); save(fig, "statuswise_bill_count.png")
 
     print(f"\n8 visualization outputs saved in: {OUT}")
+

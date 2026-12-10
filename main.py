@@ -18,11 +18,17 @@ from utils import send_execution_report
 
 BASE_DIR = Path(__file__).resolve().parent
 
+# Log directory
 LOG_DIR = BASE_DIR / "log"
-LOG_DIR.mkdir(exist_ok=True)
+LOG_DIR.mkdir(parents=True, exist_ok=True)
 
-LOG_FILE = LOG_DIR /"log"/"billing_execution.log"
-JSON_LOG = BASE_DIR /"json"/"execution_logs.json"
+# JSON directory
+JSON_DIR = BASE_DIR / "json"
+JSON_DIR.mkdir(parents=True, exist_ok=True)
+
+# Log files
+LOG_FILE = LOG_DIR / "billing_execution.log"
+JSON_LOG = JSON_DIR / "execution_logs.json"
 
 
 # ==================================================
@@ -30,7 +36,7 @@ JSON_LOG = BASE_DIR /"json"/"execution_logs.json"
 # ==================================================
 
 logging.basicConfig(
-    filename=LOG_FILE,
+    filename=str(LOG_FILE),
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
     encoding="utf-8",
@@ -72,6 +78,10 @@ def main():
 
     logging.info("Sales Analytics execution started.")
 
+    # --------------------------------------------------
+    # EXECUTE EACH ANALYSIS MODULE
+    # --------------------------------------------------
+
     for index, module in enumerate(modules, start=1):
 
         file_path = BASE_DIR / module
@@ -85,7 +95,7 @@ def main():
 
         metrics_file = LOG_DIR / f"module_metrics_{index}.json"
 
-        # Remove old metrics so previous runs are not reused.
+        # Remove previous execution metrics
         if metrics_file.exists():
             metrics_file.unlink()
 
@@ -100,6 +110,8 @@ def main():
         env["SALES_METRICS_FILE"] = str(metrics_file)
 
         error_message = ""
+        stdout_output = ""
+        stderr_output = ""
 
         print(f"\nRunning: {module}")
 
@@ -112,32 +124,45 @@ def main():
 
             result = subprocess.run(
                 [sys.executable, "-m", module_name],
-                cwd=BASE_DIR,
+                cwd=str(BASE_DIR),
                 capture_output=True,
                 text=True,
+                encoding="utf-8",
+                errors="replace",
                 env=env
             )
+
+            stdout_output = result.stdout.strip()
+            stderr_output = result.stderr.strip()
 
             if result.returncode != 0:
 
                 status = "FAILED"
 
                 error_message = (
-                    result.stderr.strip()
-                    or result.stdout.strip()
+                    stderr_output
+                    or stdout_output
                     or "Unknown execution error"
                 )
 
             else:
+
                 status = "SUCCESS"
 
-                if result.stdout:
-                    print(result.stdout)
+                if stdout_output:
+                    print(stdout_output)
+
+                if stderr_output:
+                    print(stderr_output)
 
         except Exception as error:
 
             status = "FAILED"
             error_message = str(error)
+
+        # --------------------------------------------------
+        # EXECUTION TIME
+        # --------------------------------------------------
 
         file_end = datetime.now().astimezone()
 
@@ -146,31 +171,47 @@ def main():
             3
         )
 
-        # Read metrics recorded by utils.py.
+        # --------------------------------------------------
+        # READ MODULE METRICS
+        # --------------------------------------------------
+
         rows_loaded = 0
         data_load_count = 0
 
         if metrics_file.exists():
 
             try:
+
                 metrics = json.loads(
-                    metrics_file.read_text(encoding="utf-8")
+                    metrics_file.read_text(
+                        encoding="utf-8"
+                    )
                 )
 
-                rows_loaded = metrics.get("rows_loaded", 0)
+                rows_loaded = metrics.get(
+                    "rows_loaded", 0
+                )
+
                 data_load_count = metrics.get(
                     "data_load_count", 0
                 )
 
             except (json.JSONDecodeError, OSError) as error:
+
                 logging.warning(
                     "Could not read metrics for %s: %s",
                     module,
                     error
                 )
 
+        # --------------------------------------------------
+        # MODULE EXECUTION RECORD
+        # --------------------------------------------------
+
         record = {
+            "module_number": index,
             "file_name": module,
+            "module_name": module_name,
             "start_time": file_start.isoformat(),
             "end_time": file_end.isoformat(),
             "runtime_seconds": runtime,
@@ -183,15 +224,21 @@ def main():
 
         execution_results.append(record)
 
+        # --------------------------------------------------
+        # MODULE STATUS
+        # --------------------------------------------------
+
         if status == "SUCCESS":
 
             print(f"SUCCESS: {module}")
             print(f"Runtime: {runtime} seconds")
             print(f"Rows loaded: {rows_loaded}")
+            print(f"Data load count: {data_load_count}")
 
             logging.info(
-                "%s completed successfully.",
-                module
+                "%s completed successfully in %s seconds.",
+                module,
+                runtime
             )
 
         else:
@@ -232,28 +279,66 @@ def main():
         else "FAILED"
     )
 
+    # --------------------------------------------------
+    # TOTAL METRICS
+    # --------------------------------------------------
+
+    total_rows_loaded = sum(
+        item["rows_loaded"]
+        for item in execution_results
+    )
+
+    total_data_load_count = sum(
+        item["data_load_count"]
+        for item in execution_results
+    )
+
+    # --------------------------------------------------
+    # FINAL JSON REPORT
+    # --------------------------------------------------
+
     summary = {
+
         "project": "Billing Analytics",
+
         "status": project_status,
+
         "start_time": start_time.isoformat(),
+
         "end_time": end_time.isoformat(),
+
         "runtime_seconds": total_runtime,
+
         "execution_datetime": end_time.isoformat(),
+
         "total_modules": len(modules),
+
         "modules_executed": len(execution_results),
+
         "successful_modules": successful_modules,
+
         "failed_modules": failed_modules,
+
+        "total_rows_loaded": total_rows_loaded,
+
+        "total_data_load_count": total_data_load_count,
+
         "modules": execution_results
     }
 
-    # Save complete execution report.
+    # Save complete execution report
     JSON_LOG.write_text(
         json.dumps(summary, indent=4),
         encoding="utf-8"
     )
 
+    logging.info(
+        "Project execution completed with status: %s",
+        project_status
+    )
+
     # ==================================================
-    # SEND HTML EMAIL REPORT
+    # PROJECT EXECUTION SUMMARY
     # ==================================================
 
     print("\n" + "=" * 55)
@@ -261,13 +346,28 @@ def main():
     print("=" * 55)
 
     print("Project Status:", project_status)
+
     print("Total Modules:", len(modules))
+
+    print("Executed Modules:", len(execution_results))
+
     print("Successful Modules:", successful_modules)
+
     print("Failed Modules:", failed_modules)
+
+    print("Total Rows Loaded:", total_rows_loaded)
+
+    print("Total Data Loads:", total_data_load_count)
+
     print("Total Runtime:", total_runtime, "seconds")
 
-    print("\nExecution log:", JSON_LOG)
-    print("Log file:", LOG_FILE)
+    print("\nJSON Report:", JSON_LOG)
+
+    print("Log File:", LOG_FILE)
+
+    # ==================================================
+    # SEND HTML EMAIL REPORT
+    # ==================================================
 
     try:
 
@@ -298,7 +398,19 @@ def main():
 
 if __name__ == "__main__":
 
-    success = main()
+    try:
 
-    if not success:
+        success = main()
+
+        if not success:
+            sys.exit(1)
+
+    except Exception:
+
+        logging.exception(
+            "Critical error during project execution."
+        )
+
+        print("\nCRITICAL ERROR: Check billing_execution.log")
+
         sys.exit(1)
