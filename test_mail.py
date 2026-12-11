@@ -7,7 +7,7 @@ from email.message import EmailMessage
 BASE_DIR = Path(__file__).resolve().parent
 
 config = json.loads(
-    (BASE_DIR / "mail.json").read_text(encoding="utf-8")
+    (BASE_DIR / "json" / "mail.json").read_text(encoding="utf-8")
 )
 
 if not config.get("enabled"):

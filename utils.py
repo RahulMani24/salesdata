@@ -12,7 +12,12 @@ import pandas as pd
 from tabulate import tabulate
 
 
+# ==================================================
+# PROJECT PATH CONFIGURATION
+# ==================================================
+
 BASE_DIR = Path(__file__).resolve().parent
+JSON_DIR = BASE_DIR / "json"
 
 
 # ==================================================
@@ -20,18 +25,53 @@ BASE_DIR = Path(__file__).resolve().parent
 # ==================================================
 
 def load_config():
-    path = BASE_DIR / "config.json"
+    path = JSON_DIR / "config.json"
 
-    if not path.exists():
+    if not path.is_file():
         raise FileNotFoundError(
-            "config.json not found. Create it using config.example.json."
+            f"MySQL config not found: {path}"
         )
 
-    return json.loads(path.read_text(encoding="utf-8"))
+    config = json.loads(
+        path.read_text(encoding="utf-8")
+    )
+
+    required = ["user", "password", "database"]
+
+    missing = [
+        key for key in required
+        if key not in config
+    ]
+
+    if missing:
+        raise ValueError(
+            f"Missing MySQL configuration keys: {missing}"
+        )
+
+    return {
+        "host": os.environ.get(
+            "DB_HOST",
+            config.get("host", "localhost")
+        ),
+        "port": int(
+            os.environ.get(
+                "DB_PORT",
+                config.get("port", 3306)
+            )
+        ),
+        "user": config["user"],
+        "password": config["password"],
+        "database": config["database"]
+    }
 
 
 def get_db_connection():
-    return mysql.connector.connect(**load_config())
+    config = load_config()
+
+    return mysql.connector.connect(
+        **config,
+        connection_timeout=15
+    )
 
 
 # ==================================================
@@ -39,12 +79,10 @@ def get_db_connection():
 # ==================================================
 
 def record_data_load(row_count):
-    """
-    Record the number of rows loaded by the current module.
-    Each module runs as a separate Python process.
-    """
 
-    metrics_file = os.environ.get("SALES_METRICS_FILE")
+    metrics_file = os.environ.get(
+        "SALES_METRICS_FILE"
+    )
 
     if not metrics_file:
         return
@@ -55,6 +93,11 @@ def record_data_load(row_count):
         "rows_loaded": int(row_count),
         "data_load_count": 1
     }
+
+    path.parent.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
     path.write_text(
         json.dumps(metrics, indent=4),
@@ -67,7 +110,6 @@ def record_data_load(row_count):
 # ==================================================
 
 def load_sales_data():
-    """Load sales data from MySQL and process it using Pandas."""
 
     connection = get_db_connection()
 
@@ -76,6 +118,7 @@ def load_sales_data():
             "SELECT * FROM sales_data",
             connection
         )
+
     finally:
         connection.close()
 
@@ -83,6 +126,8 @@ def load_sales_data():
 
     if df.empty:
         return df
+
+    # Required columns
 
     required = [
         "Order_ID",
@@ -107,29 +152,44 @@ def load_sales_data():
             f"sales_data is missing required columns: {missing}"
         )
 
+    # Convert order date
+
     df["Order_Date"] = pd.to_datetime(
         df["Order_Date"],
         errors="coerce"
     )
 
-    for column in [
+    # Convert numerical columns
+
+    numeric_columns = [
         "Quantity",
         "Unit_Price",
         "Revenue",
         "Return_Quantity"
-    ]:
+    ]
+
+    for column in numeric_columns:
+
         df[column] = pd.to_numeric(
             df[column],
             errors="coerce"
         ).fillna(0)
 
+    # Calculate return value
+
     df["Return_Value"] = (
-        df["Return_Quantity"] * df["Unit_Price"]
+        df["Return_Quantity"] *
+        df["Unit_Price"]
     )
 
+    # Calculate net revenue
+
     df["Net_Revenue"] = (
-        df["Revenue"] - df["Return_Value"]
+        df["Revenue"] -
+        df["Return_Value"]
     )
+
+    # Bill status
 
     df["Bill_Status"] = "No Return"
 
@@ -144,8 +204,12 @@ def load_sales_data():
         "Bill_Status"
     ] = "Partial Return"
 
+    # Extract month
+
     df["Month"] = (
-        df["Order_Date"].dt.to_period("M").astype(str)
+        df["Order_Date"]
+        .dt.to_period("M")
+        .astype(str)
     )
 
     return df
@@ -155,13 +219,19 @@ def load_sales_data():
 # DISPLAY DATAFRAME
 # ==================================================
 
-def display_dataframe(df, title="Analysis Results"):
+def display_dataframe(
+    df,
+    title="Analysis Results"
+):
 
     print(f"\n{title}")
 
     if df.empty:
+
         print("No records found.")
+
     else:
+
         print(
             tabulate(
                 df,
@@ -172,7 +242,50 @@ def display_dataframe(df, title="Analysis Results"):
             )
         )
 
-    print(f"\nRows in result: {len(df):,}")
+    print(
+        f"\nRows in result: {len(df):,}"
+    )
+
+
+# ==================================================
+# LOAD EMAIL CONFIGURATION
+# ==================================================
+
+def load_mail_config():
+
+    mail_path = JSON_DIR / "mail.json"
+
+    if not mail_path.is_file():
+        raise FileNotFoundError(
+            f"Gmail configuration not found: {mail_path}"
+        )
+
+    config = json.loads(
+        mail_path.read_text(encoding="utf-8")
+    )
+
+    if not config.get("enabled", False):
+        return None
+
+    required = [
+        "smtp_server",
+        "smtp_port",
+        "sender_email",
+        "receiver_email",
+        "app_password"
+    ]
+
+    missing = [
+        key for key in required
+        if not config.get(key)
+    ]
+
+    if missing:
+        raise ValueError(
+            f"Missing Gmail configuration keys: {missing}"
+        )
+
+    return config
 
 
 # ==================================================
@@ -181,17 +294,15 @@ def display_dataframe(df, title="Analysis Results"):
 
 def send_execution_report(summary):
 
-    mail_path = BASE_DIR / "mail.json"
+    config = load_mail_config()
 
-    if not mail_path.exists():
-        raise FileNotFoundError("mail.json not found.")
+    if config is None:
 
-    config = json.loads(
-        mail_path.read_text(encoding="utf-8")
-    )
+        print(
+            "EMAIL SKIPPED: Gmail is disabled."
+        )
 
-    if not config.get("enabled"):
-        raise ValueError("Gmail is disabled in mail.json")
+        return False
 
     project_status = summary["status"]
 
@@ -205,7 +316,10 @@ def send_execution_report(summary):
 
     module_rows = ""
 
-    for index, module in enumerate(modules, start=1):
+    for index, module in enumerate(
+        modules,
+        start=1
+    ):
 
         module_status = module["status"]
 
@@ -217,18 +331,20 @@ def send_execution_report(summary):
 
         module_rows += f"""
         <tr>
-            <td>{index}. {html.escape(module['file_name'])}</td>
-            <td>{html.escape(module['start_time'])}</td>
-            <td>{html.escape(module['end_time'])}</td>
-            <td>{module['runtime_seconds']:.3f} sec</td>
+            <td>{index}. {html.escape(str(module.get('file_name', '')))}</td>
+            <td>{html.escape(str(module.get('start_time', '')))}</td>
+            <td>{html.escape(str(module.get('end_time', '')))}</td>
+            <td>{float(module.get('runtime_seconds', 0)):.3f} sec</td>
             <td style="color:{module_color};font-weight:bold;">
-                {module_status}
+                {html.escape(str(module_status))}
             </td>
-            <td>{module.get('rows_loaded', 0):,}</td>
-            <td>{module.get('data_load_count', 0)}</td>
-            <td>{html.escape(module.get('error') or 'No error')}</td>
+            <td>{int(module.get('rows_loaded', 0)):,}</td>
+            <td>{int(module.get('data_load_count', 0))}</td>
+            <td>{html.escape(str(module.get('error') or 'No error'))}</td>
         </tr>
         """
+
+    # HTML email body
 
     html_body = f"""
     <!DOCTYPE html>
@@ -267,7 +383,7 @@ def send_execution_report(summary):
             font-weight:bold;
             color:white;
         ">
-            {project_status}
+            {html.escape(str(project_status))}
         </div>
 
         <h2 style="color:#ffffff;">
@@ -279,17 +395,17 @@ def send_execution_report(summary):
 
             <tr style="background:#25364d;">
                 <td><b>Project Start Time</b></td>
-                <td>{html.escape(summary['start_time'])}</td>
+                <td>{html.escape(str(summary.get('start_time', '')))}</td>
             </tr>
 
             <tr>
                 <td><b>Project End Time</b></td>
-                <td>{html.escape(summary['end_time'])}</td>
+                <td>{html.escape(str(summary.get('end_time', '')))}</td>
             </tr>
 
             <tr style="background:#25364d;">
                 <td><b>Total Execution Duration</b></td>
-                <td>{summary['runtime_seconds']:.3f} seconds</td>
+                <td>{float(summary.get('runtime_seconds', 0)):.3f} seconds</td>
             </tr>
 
         </table>
@@ -359,6 +475,8 @@ def send_execution_report(summary):
     </html>
     """
 
+    # Create email message
+
     message = EmailMessage()
 
     message["Subject"] = (
@@ -366,6 +484,7 @@ def send_execution_report(summary):
     )
 
     message["From"] = config["sender_email"]
+
     message["To"] = config["receiver_email"]
 
     message.set_content(
@@ -378,9 +497,12 @@ def send_execution_report(summary):
         subtype="html"
     )
 
+    # Send email
+
     with smtplib.SMTP(
         config["smtp_server"],
-        int(config["smtp_port"])
+        int(config["smtp_port"]),
+        timeout=30
     ) as server:
 
         server.starttls()
@@ -391,5 +513,9 @@ def send_execution_report(summary):
         )
 
         server.send_message(message)
+
+    print(
+        "SUCCESS: HTML Gmail report sent!"
+    )
 
     return True

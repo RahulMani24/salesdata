@@ -102,7 +102,7 @@ py -m pip install -r requirements.txt
 
 ### 5. Configure MySQL
 
-Create a MySQL database and configure your local `config.json` file.
+Create a MySQL database and save your local credentials in `json/config.json`.
 
 Example:
 
@@ -117,11 +117,11 @@ Example:
 
 Make sure the database contains the required `sales_data` table and columns.
 
-**Security:** Never upload `config.json` or your database password to GitHub.
+**Security:** Never upload `json/config.json` or your database password to GitHub.
 
 ### 6. Configure Gmail Reporting
 
-Create a Google App Password and configure your local `mail.json` file.
+Create a Google App Password and configure your local `json/mail.json` file.
 
 ```json
 {
@@ -134,7 +134,7 @@ Create a Google App Password and configure your local `mail.json` file.
 }
 ```
 
-Keep `mail.json` private. Do not upload your App Password to GitHub.
+Keep `json/mail.json` private. Do not upload your App Password to GitHub.
 
 ## ▶️ How to Run the Project
 
