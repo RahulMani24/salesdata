@@ -1,15 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets and credentials
 config.json
 mail.json
 .env
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+.streamlit/secrets.toml
+json/config.json
+json/mail.json
+
+# Logs
 log/
+docker_logs/
+*.log
+
+# Execution reports
 execution_logs.json
 execution_history.json
 module_metrics_*.json
-.streamlit/secrets.toml
+docker_reports/
+
+# IDE
 .vscode/
 .idea/
-*.log
